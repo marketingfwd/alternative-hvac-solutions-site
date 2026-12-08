@@ -1,0 +1,124 @@
+---
+import '@fontsource-variable/inter';
+import '../styles/hub.css';
+import '../styles/site.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { site } from '../data/site';
+
+interface Crumb { name: string; href: string }
+interface Props {
+  title: string;          // <= 60 characters
+  description: string;    // 140-160 characters
+  ogImage?: string;       // 1200x630, path under /images/
+  noindex?: boolean;
+  crumbs?: Crumb[];       // excludes Home, which is added automatically
+  schema?: object[];      // extra JSON-LD nodes for this page
+}
+const { title, description, ogImage = '/images/og-default.png', noindex = false, crumbs = [], schema = [] } = Astro.props;
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const abs = (p: string) => new URL(p, site.url).href;
+const [hq, hmb] = site.offices;
+const address = (o: typeof hq) => ({
+  '@type': 'PostalAddress', streetAddress: o.street, addressLocality: o.city,
+  addressRegion: o.region, postalCode: o.zip, addressCountry: 'US',
+});
+const allCrumbs = [{ name: 'Home', href: '/' }, ...crumbs];
+const graph = [
+  {
+    '@type': 'HVACBusiness',
+    '@id': abs('/#business'),
+    name: site.name,
+    legalName: site.legalName,
+    url: abs('/'),
+    telephone: site.phoneE164,
+    image: abs(ogImage),
+    logo: abs('/images/alternative-hvac-solutions-logo.png'),
+    address: address(hq),
+    areaServed: ['San Carlos', 'San Mateo', 'Burlingame', 'Belmont', 'Foster City', 'Redwood City', 'Atherton', 'Menlo Park', 'Palo Alto', 'Portola Valley', 'Los Altos', 'Half Moon Bay']
+      .map((name) => ({ '@type': 'City', name: `${name}, CA` })),
+    award: 'Mitsubishi Electric Diamond Contractor Elite',
+    knowsAbout: ['Mitsubishi Electric heat pumps', 'Mitsubishi ductless mini-splits', 'Hyper-Heating INVERTER (H2i)', 'Heat pump installation', 'Air conditioning installation and repair', 'Furnace repair', 'Indoor air quality', 'Bay Area heat pump rebates'],
+    brand: site.brands.map((name) => ({ '@type': 'Brand', name })),
+  },
+  {
+    '@type': 'HVACBusiness',
+    '@id': abs('/service-areas/half-moon-bay/#business'),
+    name: `${site.name} — Half Moon Bay`,
+    url: abs('/service-areas/half-moon-bay/'),
+    telephone: hmb.phone,
+    address: address(hmb),
+    parentOrganization: { '@id': abs('/#business') },
+  },
+  {
+    '@type': 'WebSite',
+    '@id': abs('/#website'),
+    url: abs('/'),
+    name: site.name,
+    publisher: { '@id': abs('/#business') },
+  },
+  {
+    '@type': 'WebPage',
+    '@id': `${canonical}#webpage`,
+    url: canonical,
+    name: title,
+    description,
+    isPartOf: { '@id': abs('/#website') },
+    about: { '@id': abs('/#business') },
+  },
+  ...(allCrumbs.length > 1 ? [{
+    '@type': 'BreadcrumbList',
+    itemListElement: allCrumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: abs(c.href) })),
+  }] : []),
+  ...schema,
+];
+const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
+---
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<link rel="canonical" href={canonical}>
+{noindex && <meta name="robots" content="noindex, follow">}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content={site.name}>
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:url" content={canonical}>
+<meta property="og:image" content={abs(ogImage)}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content={title}>
+<meta name="twitter:description" content={description}>
+<meta name="twitter:image" content={abs(ogImage)}>
+<meta name="theme-color" content="#0E2142">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json" set:html={jsonLd}></script>
+<!-- Keep first-touch campaign parameters for the estimate form. -->
+<script is:inline>
+(function(){try{var k='ahs_attr';if(sessionStorage.getItem(k))return;var p=new URLSearchParams(location.search),o={landing:location.pathname,referrer:document.referrer};['utm_source','utm_medium','utm_campaign','utm_term','utm_content','gclid','gbraid','wbraid','fbclid','msclkid'].forEach(function(n){if(p.get(n))o[n]=p.get(n)});sessionStorage.setItem(k,JSON.stringify(o))}catch(e){}})();
+</script>
+<script is:inline define:vars={{ gtmId: site.gtmId }}>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtmId);
+</script>
+<slot name="head" />
+</head>
+<body class="ahsm">
+<a class="skip" href="#main">Skip to content</a>
+<Header />
+<main id="main">
+  {crumbs.length > 0 && (
+    <nav class="crumbs" aria-label="Breadcrumb"><div class="ahsm-wrap"><ol>
+      {allCrumbs.map((c, i) => <li>{i < allCrumbs.length - 1 ? <a href={c.href}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>)}
+    </ol></div></nav>
+  )}
+  <slot />
+</main>
+<Footer />
+</body>
+</html>

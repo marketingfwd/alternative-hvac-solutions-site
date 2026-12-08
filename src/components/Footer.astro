@@ -1,0 +1,71 @@
+---
+import { site, cities } from '../data/site';
+const [hq, hmb] = site.offices;
+const year = new Date().getFullYear();
+---
+<footer class="ftr">
+  <div class="ahsm-wrap">
+    <div class="ftr-grid">
+      <div>
+        <h2>{site.name}</h2>
+        <address>
+          {hq.street}<br>{hq.city}, {hq.region} {hq.zip}<br>
+          <a href={site.phoneHref}>{site.phone}</a><br>
+          {site.license}
+        </address>
+        <address style="margin-top:14px">
+          <strong style="color:#fff">Half Moon Bay office</strong><br>
+          {hmb.street}<br>{hmb.city}, {hmb.region} {hmb.zip}
+        </address>
+      </div>
+      <nav aria-label="Mitsubishi">
+        <h2>Mitsubishi Electric</h2>
+        <ul>
+          <li><a href="/mitsubishi/">Mitsubishi overview</a></li>
+          <li><a href="/mitsubishi/ductless-mini-splits/">Ductless mini-splits</a></li>
+          <li><a href="/mitsubishi/heat-pumps/">Heat pumps</a></li>
+          <li><a href="/mitsubishi/multi-zone-controls/">Multi-zone &amp; controls</a></li>
+          <li><a href="/mitsubishi/eichler-homes/">Eichler homes</a></li>
+          <li><a href="/commercial/mitsubishi-city-multi/">CITY MULTI® VRF</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Services">
+        <h2>Home comfort</h2>
+        <ul>
+          <li><a href="/heat-pump/">Heat pumps</a></li>
+          <li><a href="/air-conditioning/">Air conditioning</a></li>
+          <li><a href="/heating/">Heating</a></li>
+          <li><a href="/indoor-air-quality/">Indoor air quality</a></li>
+          <li><a href="/thermostats-zoning/">Thermostats &amp; zoning</a></li>
+          <li><a href="/service/">Service &amp; maintenance</a></li>
+          <li><a href="/rebates/">Rebates</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Company">
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about/">About us</a></li>
+          <li><a href="/service-areas/">Service areas</a></li>
+          <li><a href="/brands/">Brands we install</a></li>
+          <li><a href="/projects/">Projects</a></li>
+          <li><a href="/resources/">Resources</a></li>
+          <li><a href="/commercial/">Commercial HVAC</a></li>
+          <li><a href="/request-hvac-estimate/">Request an estimate</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p style="margin-top:32px;font-size:14px;color:#AEBBD0">
+      Serving {cities.map((c) => c.name).join(', ')} and surrounding areas.
+    </p>
+    <div class="ftr-dealer">
+      <div class="ahsm-logo-chip"><img src="/images/mitsubishi-diamond-contractor-elite-logo.png" alt="Mitsubishi Electric Diamond Contractor Elite" width="150" height="52" loading="lazy" style="height:52px;width:auto;display:block"></div>
+      <p style="max-width:720px;font-size:13px;color:#AEBBD0">
+        {site.name} is an independently owned and operated Mitsubishi Electric Diamond Contractor Elite. Mitsubishi Electric, Hyper-Heating INVERTER, H2i, CITY MULTI and related marks are trademarks of their respective owners.
+      </p>
+    </div>
+    <div class="ftr-legal">
+      <span>© {year} {site.legalName} · {site.license}</span>
+      <span><a href="/privacy-policy/">Privacy Policy</a> · <a href="/terms-of-service/">Terms of Service</a></span>
+    </div>
+  </div>
+</footer>

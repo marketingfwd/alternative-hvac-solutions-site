@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import { site } from '../data/site';
+---
+<Base title="Page Not Found | Alternative HVAC Solutions" description="That page has moved or no longer exists. Find heat pump, heating and air conditioning help from Alternative HVAC Solutions." noindex>
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff">
+    <div class="ahsm-wrap prose">
+      <p class="ahsm-eyebrow">404</p>
+      <h1 style="font-size:clamp(30px,3.4vw,46px);margin-bottom:20px">We couldn’t find that page</h1>
+      <p>It may have moved when we rebuilt the site. Try the <a class="ahsm-link" href="/">home page</a>, our <a class="ahsm-link" href="/mitsubishi/">Mitsubishi Electric hub</a>, or call <a class="ahsm-link" href={site.phoneHref}>{site.phone}</a>.</p>
+      <p><a class="ahsm-btn ahsm-btn-primary" href="/request-hvac-estimate/">Request an estimate</a></p>
+    </div>
+  </section>
+</Base>

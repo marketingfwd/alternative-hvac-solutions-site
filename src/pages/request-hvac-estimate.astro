@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import EstimateForm from '../components/EstimateForm.astro';
+import { site } from '../data/site';
+const title = 'Request a Free HVAC Estimate | Alternative HVAC Solutions';
+const description = 'Request a free in-home HVAC estimate, a repair visit or a seasonal tune-up from Alternative HVAC Solutions in San Carlos. We reply within one business day.';
+---
+<Base title={title} description={description} crumbs={[{ name: 'Request an Estimate', href: '/request-hvac-estimate/' }]}>
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff;padding-top:32px">
+    <div class="ahsm-wrap ahsm-cta">
+      <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:18px">
+        <p class="ahsm-eyebrow">Free estimates · {site.license}</p>
+        <h1 style="font-size:clamp(30px,3.4vw,46px)">Request a free HVAC estimate or service visit</h1>
+        <p class="ahsm-lead" style="margin-top:0!important">Tell us what you need and we’ll ask only what’s relevant. A member of our team replies within one business day.</p>
+        <ul style="margin:0;padding-left:20px;color:var(--body);line-height:1.8">
+          <li>Free in-home assessment for new systems</li>
+          <li>Written, itemized proposals with rebates shown</li>
+          <li>{site.tenureLine}</li>
+        </ul>
+        <p style="font-size:20px;font-weight:800"><a class="ahsm-link" href={site.phoneHref}>Or call {site.phone}</a></p>
+        <img src="/images/mitsubishi-diamond-contractor-elite-logo.png" alt="Mitsubishi Electric Diamond Contractor Elite" width="184" height="64" style="height:64px;width:auto;align-self:flex-start" loading="lazy">
+      </div>
+      <div class="ahsm-form" style="border:1px solid var(--line);box-shadow:0 10px 30px rgba(27,59,112,.10)">
+        <EstimateForm context="estimate-page" />
+      </div>
+    </div>
+  </section>
+</Base>

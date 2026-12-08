@@ -1,0 +1,22 @@
+---
+import EstimateForm from './EstimateForm.astro';
+import { site } from '../data/site';
+interface Props { heading: string; lead: string; points?: string[]; context?: string; mitsubishi?: boolean }
+const { heading, lead, points = [], context = '', mitsubishi = true } = Astro.props;
+---
+<section id="estimate" class="ahsm-sec ahsm-navy ahsm-bleed">
+  <div class="ahsm-wrap ahsm-cta">
+    <div class="ahsm-cta-copy">
+      {mitsubishi && (
+        <div class="ahsm-logo-chip"><img src="/images/mitsubishi-diamond-contractor-elite-logo.png" alt="Mitsubishi Electric Diamond Contractor Elite" width="184" height="64" style="height:64px;width:auto;display:block" loading="lazy"></div>
+      )}
+      <h2>{heading}</h2>
+      <p>{lead}</p>
+      {points.length > 0 && <ul>{points.map((p) => <li>{p}</li>)}</ul>}
+      <a href={site.phoneHref} style="color:#fff;font-size:22px;font-weight:800">Or call {site.phone}</a>
+    </div>
+    <div class="ahsm-form">
+      <EstimateForm context={context} />
+    </div>
+  </div>
+</section>

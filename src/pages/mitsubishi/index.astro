@@ -1,0 +1,232 @@
+---
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import EstimateCta from '../../components/EstimateCta.astro';
+import faq from '../../data/faq-mitsubishi.json';
+import { faqSchema, serviceSchema } from '../../data/schema';
+
+// Ported from the live WordPress /mitsubishi/ hub (Oct 2026). Title and description unchanged.
+const title = 'Mitsubishi Mini-Splits & Heat Pumps | Diamond Elite | SF Peninsula';
+const description = 'Mitsubishi Electric Diamond Contractor Elite serving the SF Peninsula. Ductless mini-splits, Hyper-Heat heat pumps, 12-year warranty & rebate help. Free estimate.';
+const schema = [
+  faqSchema(faq),
+  serviceSchema('Mitsubishi Electric mini-split and heat pump installation', description, 'https://alternativehvacs.com/mitsubishi/'),
+];
+---
+<Base title={title} description={description} crumbs={[{ name: 'Mitsubishi', href: '/mitsubishi/' }]} schema={schema}>
+<!-- HERO -->
+<section class="ahsm-hero ahsm-bleed">
+<img src="/images/mitsubishi-heat-pump-installation-san-carlos.jpg" alt="Technician installing a Mitsubishi Electric heat pump at a Peninsula home" width="1920" height="1080" fetchpriority="high">
+<div class="ahsm-scrim"></div>
+<div class="ahsm-wrap">
+<p class="ahsm-kicker">Mitsubishi Electric Diamond Contractor Elite · San Carlos</p>
+<h1>Mitsubishi Mini-Splits &amp; Heat Pumps on the SF Peninsula</h1>
+<p class="ahsm-sub">The Peninsula’s premier Mitsubishi Electric Diamond Elite Contractor — custom ductless mini-splits and whole-home heat pump systems for San Carlos, Palo Alto, San Mateo &amp; beyond.</p>
+<div class="ahsm-row">
+<a class="ahsm-btn ahsm-btn-primary" href="#estimate">Request Free In-Home Estimate</a>
+<a class="ahsm-btn ahsm-btn-ghost" href="#ahsm-selector">Calculate Bay Area Rebates</a>
+</div>
+<div class="ahsm-proof">
+<span><span class="ahsm-stars" aria-hidden="true">★★★★★</span> <strong style="color:#fff">5.0 on Google</strong></span>
+<span>CA Lic. #967878</span>
+<span>Over 40 Years on the Peninsula</span>
+</div>
+</div>
+</section>
+
+<!-- TRUST STRIP -->
+<section class="ahsm-trust ahsm-bleed">
+<div class="ahsm-wrap">
+<div class="ahsm-trust-logos">
+<img src="/images/mitsubishi-electric-logo.png" alt="Mitsubishi Electric Heating &amp; Air Conditioning" style="height:54px;width:auto">
+<span aria-hidden="true"></span>
+<img src="/images/mitsubishi-diamond-contractor-elite-logo.png" alt="Mitsubishi Electric Diamond Contractor Elite" style="height:58px;width:auto">
+</div>
+<div class="ahsm-trust-items">
+<div class="ahsm-ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B3B70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg><div><b>12-Year Warranty</b><small>Parts &amp; compressor on qualifying installs*</small></div></div>
+<div class="ahsm-ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E60012" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l7 10-7 10-7-10z"></path><path d="M12 7l3.5 5-3.5 5-3.5-5z"></path></svg><div><b>Diamond Contractor Elite</b><small>Mitsubishi's top dealer tier</small></div></div>
+<div class="ahsm-ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B3B70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><div><b>Local to San Carlos</b><small>Plus our Half Moon Bay location</small></div></div>
+</div>
+</div>
+</section>
+
+<!-- AT A GLANCE -->
+<section class="ahsm-sec ahsm-bleed" style="background:#fff;padding-top:64px;padding-bottom:16px">
+<div class="ahsm-wrap" style="max-width:960px">
+<h2>Your Diamond Elite Mitsubishi HVAC Contractor on the Peninsula</h2>
+<p class="ahsm-lead" style="max-width:none">Alternative HVAC Solutions is a Mitsubishi Electric Diamond Contractor Elite based in San Carlos, California. We design, install and service Mitsubishi ductless mini-splits, Hyper-Heating INVERTER® (H2i®) heat pumps, ducted heat pump systems and multi-zone controls for homes from Burlingame to Los Altos — including Palo Alto, Menlo Park, Redwood City, San Mateo and Half Moon Bay. Every Mitsubishi system we install is sized room by room, eligible for Mitsubishi's 12-year limited warranty when registered, and paired with help claiming local heat pump rebates.</p>
+</div>
+</section>
+
+<!-- SYSTEM SELECTOR -->
+<section id="ahsm-selector" class="ahsm-sec ahsm-mist ahsm-bleed">
+<div class="ahsm-wrap">
+<p class="ahsm-eyebrow">System &amp; Rebate Preview</p>
+<h2>Which Mitsubishi mini-split or heat pump system fits your Peninsula home?</h2>
+<p class="ahsm-lead">Pick your home type to see the Mitsubishi configuration we most often design for it — and the Bay Area incentives that can help pay for it.</p>
+<div class="ahsm-sel" style="margin-top:36px">
+<input type="radio" name="ahsm-home" id="ahsm-h1">
+<input type="radio" name="ahsm-home" id="ahsm-h2" checked="">
+<input type="radio" name="ahsm-home" id="ahsm-h3">
+<input type="radio" name="ahsm-home" id="ahsm-h4">
+<div class="ahsm-sel-grid">
+<div class="ahsm-chips">
+<label for="ahsm-h1"><span><b>Single-Story Home</b><small>Ranch, bungalow, cottage</small></span><i aria-hidden="true">›</i></label>
+<label for="ahsm-h2"><span><b>Eichler / Mid-Century</b><small>Post-and-beam, flat roof, radiant heat</small></span><i aria-hidden="true">›</i></label>
+<label for="ahsm-h3"><span><b>Two-Story / Multi-Zone</b><small>Upstairs too hot, downstairs too cold</small></span><i aria-hidden="true">›</i></label>
+<label for="ahsm-h4"><span><b>Single Room, Addition or ADU</b><small>Office, primary suite, garage conversion</small></span><i aria-hidden="true">›</i></label>
+<p style="font-size:13px;color:#5A6578;margin-top:6px">Every home is different. Your in-home estimate includes a room-by-room load calculation.</p>
+</div>
+<div class="ahsm-panels">
+
+<div class="ahsm-panel ahsm-p1">
+<div class="ahsm-panel-img"><img src="/images/mitsubishi-hyper-heat-outdoor-unit-install.jpg" alt="Mitsubishi Hyper-Heat outdoor unit at a home" loading="lazy"></div>
+<div class="ahsm-panel-body">
+<div><span class="ahsm-tag">Recommended configuration</span><h3>Whole-Home Heat Pump — Ducted or Ductless</h3></div>
+<p>Most single-story Peninsula homes can replace a gas furnace and AC with one all-electric Mitsubishi system.</p>
+<dl class="ahsm-dl"><div><dt>Indoor units</dt><dd>Ducted air handler or 3–5 wall units</dd></div><div><dt>Typical zones</dt><dd>1–5 zones</dd></div><div><dt>Outdoor unit</dt><dd>Hyper-Heating INVERTER® (H2i®)</dd></div><div><dt>Control</dt><dd>Mitsubishi Comfort app + wall controller</dd></div></dl>
+<div class="ahsm-rebate"><div><span class="ahsm-tag">Potential incentives</span><strong>Rebates up to $3,500 + 0% financing†</strong></div><a class="ahsm-btn ahsm-btn-primary" href="#estimate">Get My Exact Quote</a></div>
+</div>
+</div>
+
+<div class="ahsm-panel ahsm-p2">
+<div class="ahsm-panel-img"><img src="/images/mitsubishi-ductless-wall-unit-living-room.jpg" alt="Mitsubishi wall-mounted ductless unit in a modern living room" loading="lazy"></div>
+<div class="ahsm-panel-body">
+<div><span class="ahsm-tag">Recommended configuration</span><h3>Ductless Comfort — No Attic or Ducts Required</h3></div>
+<p>Flat roofs and aging radiant floors make Eichlers a natural fit for ductless: slim indoor units, discreet line-set routing, room-by-room control.</p>
+<dl class="ahsm-dl"><div><dt>Indoor units</dt><dd>Low-profile wall &amp; floor units</dd></div><div><dt>Typical zones</dt><dd>2–6 zones</dd></div><div><dt>Outdoor unit</dt><dd>Multi-zone H2i® heat pump</dd></div><div><dt>Control</dt><dd>Mitsubishi Comfort app + wall controller</dd></div></dl>
+<div class="ahsm-rebate"><div><span class="ahsm-tag">Potential incentives</span><strong>Rebates up to $3,500 + 0% financing†</strong></div><a class="ahsm-btn ahsm-btn-primary" href="#estimate">Get My Exact Quote</a></div>
+</div>
+</div>
+
+<div class="ahsm-panel ahsm-p3">
+<div class="ahsm-panel-img"><img src="/images/mitsubishi-multi-zone-system-home.jpg" alt="Cutaway of a multi-zone Mitsubishi system across a two-story home" loading="lazy"></div>
+<div class="ahsm-panel-body">
+<div><span class="ahsm-tag">Recommended configuration</span><h3>Zoned Comfort for Every Floor</h3></div>
+<p>Pair a ducted air handler with ductless units or ceiling cassettes so every level holds its own temperature.</p>
+<dl class="ahsm-dl"><div><dt>Indoor units</dt><dd>Air handler + cassettes / wall units</dd></div><div><dt>Typical zones</dt><dd>3–8 zones</dd></div><div><dt>Outdoor unit</dt><dd>Multi-zone or dual H2i® units</dd></div><div><dt>Control</dt><dd>Mitsubishi Comfort app + wall controllers</dd></div></dl>
+<div class="ahsm-rebate"><div><span class="ahsm-tag">Potential incentives</span><strong>Rebates up to $3,500 + 0% financing†</strong></div><a class="ahsm-btn ahsm-btn-primary" href="#estimate">Get My Exact Quote</a></div>
+</div>
+</div>
+
+<div class="ahsm-panel ahsm-p4">
+<div class="ahsm-panel-img"><img src="/images/mitsubishi-ceiling-cassette-kitchen.jpg" alt="Recessed Mitsubishi ceiling cassette" loading="lazy"></div>
+<div class="ahsm-panel-body">
+<div><span class="ahsm-tag">Recommended configuration</span><h3>Single-Zone Mini-Split</h3></div>
+<p>Fix one problem room — or condition a new addition or ADU — without touching the rest of the house.</p>
+<dl class="ahsm-dl"><div><dt>Indoor units</dt><dd>One wall unit or ceiling cassette</dd></div><div><dt>Typical zones</dt><dd>1 zone</dd></div><div><dt>Outdoor unit</dt><dd>Compact single-zone heat pump</dd></div><div><dt>Control</dt><dd>Mitsubishi Comfort app + wall controller</dd></div></dl>
+<div class="ahsm-rebate"><div><span class="ahsm-tag">Potential incentives</span><strong>Ask about local rebates + 0% financing†</strong></div><a class="ahsm-btn ahsm-btn-primary" href="#estimate">Get My Exact Quote</a></div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+<p class="ahsm-note">†Rebates and 0% financing (up to $10,000) are offered through Peninsula Clean Energy and other programs for eligible customers; amounts and terms change. <a href="/rebates/" style="color:#1B3B70;text-decoration:underline">See current heat pump rebates</a>.</p>
+</div>
+</section>
+
+<!-- TECHNOLOGY GRID -->
+<section class="ahsm-sec ahsm-bleed" style="background:#fff">
+<div class="ahsm-wrap">
+<div class="ahsm-head">
+<div><p class="ahsm-eyebrow">Why Mitsubishi Electric</p><h2>Why Peninsula homeowners choose Mitsubishi mini-splits &amp; heat pumps</h2></div>
+<img src="/images/mitsubishi-electric-logo.png" alt="Mitsubishi Electric" style="height:46px;width:auto" loading="lazy">
+</div>
+<div class="ahsm-grid3">
+<article class="ahsm-card">
+<div class="ahsm-vis"><svg width="150" height="96" viewBox="0 0 150 96" fill="none" aria-hidden="true"><rect x="45" y="6" width="60" height="16" rx="4" stroke="#1B3B70" stroke-width="2"></rect><circle cx="75" cy="18" r="3" fill="#E60012"></circle><path d="M75 22 L30 90 M75 22 L120 90" stroke="#9FB0C8" stroke-width="1.5" stroke-dasharray="4 4"></path><circle cx="98" cy="70" r="7" stroke="#1B3B70" stroke-width="2"></circle><path d="M98 77v12" stroke="#1B3B70" stroke-width="2"></path><path d="M75 22 L98 62" stroke="#E60012" stroke-width="2"></path></svg></div>
+<h3>3D i-See Sensor® room tracking</h3>
+<p>Scans the room to locate occupants and directs airflow toward — or away from — people, so comfort follows you.</p>
+</article>
+<article class="ahsm-card">
+<div class="ahsm-vis"><svg width="44" height="80" viewBox="0 0 44 80" fill="none" aria-hidden="true"><rect x="14" y="4" width="16" height="56" rx="8" stroke="#1B3B70" stroke-width="2"></rect><circle cx="22" cy="66" r="10" stroke="#1B3B70" stroke-width="2"></circle><rect x="19" y="36" width="6" height="26" fill="#4AA7DA"></rect><circle cx="22" cy="66" r="7" fill="#4AA7DA"></circle></svg><div><div style="font-size:30px;font-weight:800;color:#1B3B70;line-height:1">H2i®</div><div style="font-size:13px;color:#5A6578">Hyper-Heating INVERTER®</div></div></div>
+<h3>Hyper-Heating INVERTER® (H2i®) cold-climate heating</h3>
+<p>Rated to keep heating in sub-freezing temperatures — far colder than a Peninsula winter — so you can retire the gas furnace with confidence.</p>
+</article>
+<article class="ahsm-card">
+<div class="ahsm-vis ahsm-db" role="img" aria-label="Sound comparison: Mitsubishi indoor unit as low as 19 decibels, whisper about 30, refrigerator about 40, conversation about 60">
+<div><span style="font-weight:800;color:#1B3B70">Mitsubishi</span><span style="width:19%;background:#E60012"></span><span style="font-weight:800;color:#1B3B70">19 dB</span></div>
+<div><span>Whisper</span><span style="width:30%"></span><span>~30 dB</span></div>
+<div><span>Refrigerator</span><span style="width:40%"></span><span>~40 dB</span></div>
+<div><span>Conversation</span><span style="width:60%"></span><span>~60 dB</span></div>
+</div>
+<h3>Whisper-quiet Mitsubishi indoor units</h3>
+<p>Select indoor units run as low as 19 dB(A) — quieter than a whisper. Ideal for bedrooms, home offices and nurseries.</p>
+</article>
+<article class="ahsm-card">
+<div class="ahsm-vis"><div class="ahsm-zone"><small>Bedroom</small><b>68°</b></div><div class="ahsm-zone"><small>Office</small><b>72°</b></div><div class="ahsm-zone"><small>Guest</small><b style="color:#9FB0C8">OFF</b></div></div>
+<h3>Room-by-room zone control with the Mitsubishi Comfort app</h3>
+<p>Set each room to its own temperature from a wall controller or the Mitsubishi Comfort app — and stop paying to condition empty rooms.</p>
+</article>
+<article class="ahsm-card">
+<div class="ahsm-vis"><img src="/images/mitsubishi-diamond-contractor-elite-logo.png" alt="Diamond Contractor Elite" style="height:70px;width:auto" loading="lazy"><div style="display:flex;flex-direction:column;align-items:center;justify-content:center;width:78px;height:78px;border-radius:50%;border:3px solid #1B3B70;color:#1B3B70"><span style="font-size:26px;font-weight:800;line-height:1">12</span><span style="font-size:10px;font-weight:700;letter-spacing:.08em">YEAR</span></div></div>
+<h3>12-year Mitsubishi Diamond Contractor warranty</h3>
+<p>Systems installed by a Diamond Contractor qualify for Mitsubishi's extended 12-year parts and compressor limited warranty.*</p>
+</article>
+<article class="ahsm-card">
+<div class="ahsm-vis" style="flex-wrap:wrap"><span class="ahsm-chiptxt">Peninsula Clean Energy</span><span class="ahsm-chiptxt">BayREN Home+</span></div>
+<h3>Bay Area heat pump rebates, maximized</h3>
+<p>We identify every incentive your home qualifies for and help with the paperwork, so the savings land in your pocket.</p>
+</article>
+</div>
+<p class="ahsm-note">*Limited warranty terms set by Mitsubishi Electric; product registration required.</p>
+</div>
+</section>
+
+<!-- PRODUCT LINES -->
+<section class="ahsm-sec ahsm-dark ahsm-bleed">
+<div class="ahsm-wrap">
+<div class="ahsm-head">
+<div><p class="ahsm-eyebrow" style="color:#F4901E">Mitsubishi Product Lines</p><h2 style="color:#fff">Mitsubishi ductless mini-splits, ducted heat pumps &amp; multi-zone systems</h2></div>
+<img src="/images/mitsubishi-electric-logo-reverse.png" alt="Mitsubishi Electric" style="height:44px;width:auto" loading="lazy">
+</div>
+<div class="ahsm-grid3">
+<a class="ahsm-prod" href="/mitsubishi/ductless-mini-splits/"><img src="/images/mitsubishi-ductless-wall-unit-living-room.jpg" alt="Wall-mounted Mitsubishi ductless unit in a living room" loading="lazy"><div><h3>Mitsubishi Ductless Mini-Splits</h3><p>Wall, floor and ceiling-cassette units for homes without ducts, additions and problem rooms.</p><span>Explore ductless systems →</span></div></a>
+<a class="ahsm-prod" href="/mitsubishi/heat-pumps/"><img src="/images/mitsubishi-hyper-heat-outdoor-unit-install.jpg" alt="Technicians with a Mitsubishi Hyper-Heat outdoor unit" loading="lazy" style="object-position:50% 40%"><div><h3>Mitsubishi Ducted Heat Pump Systems</h3><p>Replace a gas furnace and AC with one all-electric system that uses your existing ductwork.</p><span>Explore whole-home heat pumps →</span></div></a>
+<a class="ahsm-prod" href="/mitsubishi/multi-zone-controls/"><img src="/images/mitsubishi-ceiling-cassette-kitchen.jpg" alt="Recessed Mitsubishi ceiling cassette" loading="lazy"><div><h3>Mitsubishi Multi-Zone Air Handlers &amp; Controls</h3><p>Mix ducted and ductless units on one outdoor system, managed with the Mitsubishi Comfort app.</p><span>Explore multi-zone &amp; controls →</span></div></a>
+</div>
+<p style="margin-top:28px;color:#DCE4F0;font-size:15px">Commercial property? See <a href="/commercial/mitsubishi-city-multi/" style="color:#F4901E;font-weight:700">Mitsubishi CITY MULTI® VRF systems</a>.</p>
+</div>
+</section>
+
+<!-- COVERAGE -->
+<section class="ahsm-sec ahsm-bleed" style="background:#fff">
+<div class="ahsm-wrap ahsm-cov">
+<div class="ahsm-cov-main">
+<p class="ahsm-eyebrow">Peninsula Service Areas</p>
+<h2>Mitsubishi mini-split &amp; heat pump installation across the San Francisco Peninsula</h2>
+<p class="ahsm-lead">Based in San Carlos, our crews are minutes from every Peninsula city — and know each one's permit and rebate rules.</p>
+<div class="ahsm-cities">
+<a class="ahsm-city" href="/service-areas/san-carlos/">San Carlos <span class="ahsm-badge">HQ</span></a>
+<a class="ahsm-city" href="/service-areas/san-mateo/">San Mateo <span aria-hidden="true">›</span></a>
+<a class="ahsm-city" href="/service-areas/redwood-city/">Redwood City <span aria-hidden="true">›</span></a>
+<a class="ahsm-city" href="/service-areas/palo-alto/">Palo Alto <span aria-hidden="true">›</span></a>
+<a class="ahsm-city" href="/service-areas/menlo-park/">Menlo Park <span aria-hidden="true">›</span></a>
+<a class="ahsm-city" href="/service-areas/burlingame/">Burlingame <span aria-hidden="true">›</span></a>
+<span class="ahsm-city">Belmont</span>
+<span class="ahsm-city">Atherton</span>
+<span class="ahsm-city">Foster City</span>
+<span class="ahsm-city">Los Altos</span>
+<span class="ahsm-city">Portola Valley</span>
+<a class="ahsm-city" href="/service-areas/half-moon-bay/">Half Moon Bay <span class="ahsm-badge" style="background:#007A89">Office</span></a>
+</div>
+</div>
+<div class="ahsm-corr" role="img" aria-label="Peninsula corridor along Highway 101, north to south: Burlingame, San Mateo, Foster City, Belmont, San Carlos headquarters, Redwood City, Atherton, Menlo Park, Palo Alto, Los Altos">
+<div class="ahsm-corr-t">The 101 Corridor · North → South</div>
+<ol><li>Burlingame</li><li>San Mateo</li><li>Foster City</li><li>Belmont</li><li class="hq">San Carlos — HQ</li><li>Redwood City</li><li>Atherton</li><li>Menlo Park</li><li>Palo Alto</li><li>Los Altos</li></ol>
+<div class="ahsm-corr-f">Coastside: <strong style="color:#1B3B70">Half Moon Bay</strong> location</div>
+</div>
+</div>
+</section>
+
+
+  <Faq items={faq} eyebrow="FAQ: Mitsubishi HVAC" heading="Mitsubishi mini-split & heat pump FAQs" />
+
+  <EstimateCta
+    heading="Request a free in-home Mitsubishi HVAC estimate"
+    lead="Our comfort advisor will measure your home, design a system room by room, and itemize every rebate you qualify for."
+    points={['No-pressure, written proposal', 'Rebate paperwork help', '12-year warranty on qualifying installs*']}
+    context="mitsubishi-hub"
+  />
+</Base>

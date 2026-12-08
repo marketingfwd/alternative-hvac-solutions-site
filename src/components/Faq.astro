@@ -1,0 +1,20 @@
+---
+// Renders an accordion and returns matching FAQPage JSON-LD via the `faqSchema` helper.
+interface Item { q: string; a: string }
+interface Props { items: Item[]; eyebrow?: string; heading: string }
+const { items, eyebrow, heading } = Astro.props;
+---
+<section class="ahsm-sec ahsm-mist ahsm-bleed">
+  <div class="ahsm-wrap">
+    <div class="ahsm-faq">
+      {eyebrow && <p class="ahsm-eyebrow">{eyebrow}</p>}
+      <h2 style="margin-bottom:28px">{heading}</h2>
+      {items.map((item, i) => (
+        <details open={i === 0}>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

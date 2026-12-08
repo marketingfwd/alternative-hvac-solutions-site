@@ -1,0 +1,89 @@
+---
+// One-screen branching estimate form. Branching is CSS-only (:has), so it works
+// before any script loads. Posts to /api/estimate, which forwards to GoHighLevel
+// and redirects to /thank-you/.
+interface Props { id?: string; context?: string }
+const { id = 'est', context = '' } = Astro.props;
+const needs = [
+  { value: 'install', label: 'New HVAC installation' },
+  { value: 'repair', label: 'HVAC repair' },
+  { value: 'maintenance', label: 'Routine / seasonal maintenance' },
+  { value: 'other', label: 'Something else' },
+];
+const issues = ['No heat', 'No cooling', 'Not keeping up', 'Strange noise or smell', 'Leaking water', 'Not sure'];
+---
+<form class="est" id={id} action="/api/estimate" method="post" data-estimate-form>
+  <input class="hp" type="text" name="company_website" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <input type="hidden" name="form_context" value={context}>
+  <input type="hidden" name="page_url" value="">
+  <input type="hidden" name="attribution" value="">
+
+  <fieldset>
+    <legend>How can we help?</legend>
+    <div class="est-opts">
+      {needs.map((n) => (
+        <label><input type="radio" name="need" value={n.value} required>{n.label}</label>
+      ))}
+    </div>
+  </fieldset>
+
+  <div class="est-branch" data-for="install">
+    <p class="est-note">We’ll start with a free in-home assessment, measure your home room by room, and walk you through every option that fits — including the rebates you qualify for. No pressure, and a written proposal either way.</p>
+  </div>
+
+  <div class="est-branch" data-for="repair">
+    <fieldset>
+      <p class="est-q" id={`${id}-issue`}>What’s happening with your system?</p>
+      <div class="est-sub" role="group" aria-labelledby={`${id}-issue`}>
+        {issues.map((issue) => (
+          <label><input type="radio" name="repair_issue" value={issue}>{issue}</label>
+        ))}
+      </div>
+    </fieldset>
+  </div>
+
+  <div class="est-branch" data-for="maintenance">
+    <p class="est-note">Easy. Leave your details and we’ll call to get your tune-up on the calendar.</p>
+  </div>
+
+  <div class="est-branch" data-for="other">
+    <label class="est-field">Tell us briefly what you need
+      <textarea name="note" maxlength="600" placeholder="A sentence or two is plenty."></textarea>
+    </label>
+  </div>
+
+  <div class="est-contact">
+    <div class="est-fields">
+      <label class="est-field">Name
+        <input type="text" name="name" autocomplete="name" required>
+      </label>
+      <label class="est-field">Phone
+        <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required>
+      </label>
+      <label class="est-field">Email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label class="est-field">ZIP code
+        <input type="text" name="zip" autocomplete="postal-code" inputmode="numeric" pattern="[0-9]{5}" maxlength="5" required>
+      </label>
+    </div>
+    <label class="est-consent">
+      <input type="checkbox" name="sms_consent" value="yes">
+      <span>It’s OK to text me about this request. Message and data rates may apply. Reply STOP to opt out. Consent is not required to get an estimate.</span>
+    </label>
+    <button class="ahsm-btn ahsm-btn-primary" type="submit">Send My Request</button>
+    <p class="est-fine">We reply within one business day. Need us sooner? Call <a class="ahsm-link" href="tel:+16503224328">(650) 322-4328</a>.</p>
+  </div>
+</form>
+
+<script is:inline>
+document.querySelectorAll('[data-estimate-form]').forEach(function (f) {
+  try {
+    f.elements.page_url.value = location.href;
+    f.elements.attribution.value = sessionStorage.getItem('ahs_attr') || '';
+    var need = new URLSearchParams(location.search).get('need');
+    var pick = need && f.querySelector('input[name=need][value="' + need.replace(/[^a-z]/g, '') + '"]');
+    if (pick) pick.checked = true;
+  } catch (e) {}
+});
+</script>

@@ -1,0 +1,37 @@
+---
+import { site, nav } from '../data/site';
+const path = Astro.url.pathname;
+const current = (href: string) => (path.startsWith(href) ? 'page' : undefined);
+---
+<div class="hdr-util">
+  <div class="ahsm-wrap">
+    <span>{site.tenureLine}</span>
+    <nav aria-label="Utility">
+      <a href="/about/reviews/">Review Us</a>
+      <a href="/careers/">Careers</a>
+      <a href={site.phoneHref}>Call {site.phone}</a>
+    </nav>
+  </div>
+</div>
+<header class="hdr">
+  <div class="ahsm-wrap">
+    <a class="hdr-logo" href="/" aria-label={`${site.name} home`}>
+      <img src="/images/alternative-hvac-solutions-logo.png" alt={site.name} width="190" height="48">
+    </a>
+    <nav class="hdr-nav desktop" aria-label="Primary">
+      <ul>
+        {nav.map((n) => <li><a href={n.href} aria-current={current(n.href)}>{n.label}</a></li>)}
+        <li><a class="ahsm-btn ahsm-btn-primary" href="/request-hvac-estimate/">Free Estimate</a></li>
+      </ul>
+    </nav>
+    <details class="hdr-menu">
+      <summary>Menu</summary>
+      <nav class="hdr-nav" aria-label="Primary mobile">
+        <ul>
+          {nav.map((n) => <li><a href={n.href} aria-current={current(n.href)}>{n.label}</a></li>)}
+          <li><a class="ahsm-btn ahsm-btn-primary" href="/request-hvac-estimate/">Free Estimate</a></li>
+        </ul>
+      </nav>
+    </details>
+  </div>
+</header>

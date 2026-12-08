@@ -1,0 +1,29 @@
+---
+import { cities, corridor } from '../data/site';
+interface Props { eyebrow?: string; heading: string; lead: string }
+const { eyebrow = 'Peninsula Service Areas', heading, lead } = Astro.props;
+---
+<section class="ahsm-sec ahsm-bleed" style="background:#fff">
+  <div class="ahsm-wrap ahsm-cov">
+    <div class="ahsm-cov-main">
+      <p class="ahsm-eyebrow">{eyebrow}</p>
+      <h2>{heading}</h2>
+      <p class="ahsm-lead">{lead}</p>
+      <div class="ahsm-cities">
+        {cities.map((c) => {
+          const badge = c.badge
+            ? <span class="ahsm-badge" style={c.badge === 'Office' ? 'background:#007A89' : undefined}>{c.badge}</span>
+            : (c.built ? <span aria-hidden="true">›</span> : null);
+          return c.built
+            ? <a class="ahsm-city" href={`/service-areas/${c.slug}/`}>{c.name} {badge}</a>
+            : <span class="ahsm-city">{c.name} {badge}</span>;
+        })}
+      </div>
+    </div>
+    <div class="ahsm-corr" role="img" aria-label={`Peninsula corridor along Highway 101, north to south: ${corridor.join(', ')}`}>
+      <div class="ahsm-corr-t">The 101 Corridor · North → South</div>
+      <ol>{corridor.map((c) => <li class={c.includes('HQ') ? 'hq' : undefined}>{c}</li>)}</ol>
+      <div class="ahsm-corr-f">Coastside: <strong style="color:#1B3B70">Half Moon Bay</strong> location</div>
+    </div>
+  </div>
+</section>

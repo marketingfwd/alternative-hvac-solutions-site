@@ -1,0 +1,146 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import EstimateCta from '../components/EstimateCta.astro';
+import ServiceAreas from '../components/ServiceAreas.astro';
+import faq from '../data/faq-home.json';
+import { faqSchema } from '../data/schema';
+import { site } from '../data/site';
+
+const title = 'San Carlos HVAC Contractor | Mitsubishi Diamond Elite Dealer';
+const description = 'Heat pump, air conditioning and heating installation and repair across the SF Peninsula. Mitsubishi Electric Diamond Contractor Elite. Free in-home estimates.';
+
+const help = [
+  { need: 'install', title: 'New HVAC installation', text: 'Heat pumps, mini-splits, AC and furnaces. Free in-home assessment.', cta: 'Get a free estimate' },
+  { need: 'repair', title: 'HVAC repair', text: 'No heat, no cooling or something that sounds wrong.', cta: 'Request service' },
+  { need: 'maintenance', title: 'Routine / seasonal maintenance', text: 'Tune-ups that keep your system efficient and under warranty.', cta: 'Schedule a tune-up' },
+  { need: 'other', title: 'Something else', text: 'Air quality, zoning, thermostats or a question.', cta: 'Tell us what you need' },
+];
+const hubs = [
+  { href: '/heat-pump/', title: 'Heat pumps', text: 'One all-electric system for heating and cooling, sized room by room for your home.', cta: 'Explore heat pumps' },
+  { href: '/air-conditioning/', title: 'Air conditioning', text: 'Central AC and ductless cooling for Peninsula homes that were built without it.', cta: 'Explore cooling' },
+  { href: '/heating/', title: 'Heating', text: 'Furnace repair and replacement, and a clear path to electric heat when you are ready.', cta: 'Explore heating' },
+  { href: '/indoor-air-quality/', title: 'Indoor air quality', text: 'Filtration and purification for smoke season, allergies and dust.', cta: 'Explore air quality' },
+  { href: '/thermostats-zoning/', title: 'Thermostats & zoning', text: 'Room-by-room control so you stop heating and cooling empty rooms.', cta: 'Explore controls' },
+  { href: '/service/', title: 'Service & maintenance', text: 'Repairs, seasonal tune-ups and an Extended Service Agreement that covers both.', cta: 'Explore service' },
+];
+---
+<Base title={title} description={description} schema={[faqSchema(faq)]}>
+  <!-- HERO -->
+  <section class="ahsm-hero ahsm-bleed">
+    <img src="/images/mitsubishi-wall-mounted-heat-pump-homeowners.jpg" alt="Technician explaining a Mitsubishi wall-mounted heat pump to homeowners" width="1920" height="1080" fetchpriority="high">
+    <div class="ahsm-scrim"></div>
+    <div class="ahsm-wrap">
+      <p class="ahsm-kicker">Mitsubishi Electric Diamond Contractor Elite · San Carlos</p>
+      <h1>Heat Pumps, Heating &amp; Air Conditioning for SF Peninsula Homes</h1>
+      <p class="ahsm-sub">{site.tenureLine}. We design, install and service home comfort systems from Burlingame to Los Altos — and we are a Mitsubishi Electric Diamond Contractor Elite.</p>
+      <div class="ahsm-row">
+        <a class="ahsm-btn ahsm-btn-primary" href="#estimate">Request Free In-Home Estimate</a>
+        <a class="ahsm-btn ahsm-btn-ghost" href={site.phoneHref}>Call {site.phone}</a>
+      </div>
+      <div class="ahsm-proof">
+        <span>{site.license}</span>
+        <span>{site.tenure} on the Peninsula</span>
+        <span>San Carlos &amp; Half Moon Bay offices</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="ahsm-trust ahsm-bleed">
+    <div class="ahsm-wrap">
+      <div class="ahsm-trust-logos">
+        <img src="/images/mitsubishi-electric-logo.png" alt="Mitsubishi Electric Heating &amp; Air Conditioning" width="150" height="54" style="height:54px;width:auto">
+        <span aria-hidden="true"></span>
+        <img src="/images/mitsubishi-diamond-contractor-elite-logo.png" alt="Mitsubishi Electric Diamond Contractor Elite" width="166" height="58" style="height:58px;width:auto">
+      </div>
+      <div class="ahsm-trust-items">
+        <div class="ahsm-ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#E60012" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l7 10-7 10-7-10z"></path><path d="M12 7l3.5 5-3.5 5-3.5-5z"></path></svg><div><b>Diamond Contractor Elite</b><small>Mitsubishi’s top dealer tier</small></div></div>
+        <div class="ahsm-ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B3B70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><div><b>{site.tenure}</b><small>Of HVAC excellence on the Peninsula</small></div></div>
+        <div class="ahsm-ti"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#1B3B70" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><div><b>Local to San Carlos</b><small>Plus our Half Moon Bay location</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW CAN WE HELP -->
+  <section class="ahsm-sec ahsm-mist ahsm-bleed">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Start here</p>
+      <h2>How can we help with your home’s heating and cooling?</h2>
+      <p class="ahsm-lead">Pick what you need and we’ll ask only what’s relevant. It takes about a minute.</p>
+      <div class="help-grid">
+        {help.map((h) => (
+          <a class="help-card" href={`/request-hvac-estimate/?need=${h.need}`}>
+            <b>{h.title}</b><span>{h.text}</span><i>{h.cta} →</i>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- MITSUBISHI -->
+  <section class="ahsm-sec ahsm-dark ahsm-bleed">
+    <div class="ahsm-wrap">
+      <div class="ahsm-head">
+        <div><p class="ahsm-eyebrow" style="color:#F4901E">Mitsubishi Electric</p><h2 style="color:#fff">Mitsubishi mini-splits &amp; heat pumps, installed by a Diamond Contractor Elite</h2></div>
+        <img src="/images/mitsubishi-electric-logo-reverse.png" alt="Mitsubishi Electric" width="122" height="44" style="height:44px;width:auto" loading="lazy">
+      </div>
+      <div class="ahsm-grid3">
+        <a class="ahsm-prod" href="/mitsubishi/ductless-mini-splits/"><img src="/images/mitsubishi-ductless-wall-unit-living-room.jpg" alt="Wall-mounted Mitsubishi ductless unit in a living room" width="800" height="480" loading="lazy"><div><h3>Mitsubishi Ductless Mini-Splits</h3><p>Wall, floor and ceiling-cassette units for homes without ducts, additions and problem rooms.</p><span>Explore ductless systems →</span></div></a>
+        <a class="ahsm-prod" href="/mitsubishi/heat-pumps/"><img src="/images/mitsubishi-hyper-heat-outdoor-unit-install.jpg" alt="Technicians with a Mitsubishi Hyper-Heat outdoor unit" width="800" height="480" loading="lazy" style="object-position:50% 40%"><div><h3>Mitsubishi Ducted Heat Pump Systems</h3><p>Replace a gas furnace and AC with one all-electric system that uses your existing ductwork.</p><span>Explore whole-home heat pumps →</span></div></a>
+        <a class="ahsm-prod" href="/mitsubishi/multi-zone-controls/"><img src="/images/mitsubishi-ceiling-cassette-kitchen.jpg" alt="Recessed Mitsubishi ceiling cassette" width="800" height="480" loading="lazy"><div><h3>Mitsubishi Multi-Zone Air Handlers &amp; Controls</h3><p>Mix ducted and ductless units on one outdoor system, managed with the Mitsubishi Comfort app.</p><span>Explore multi-zone &amp; controls →</span></div></a>
+      </div>
+      <p style="margin-top:28px;color:#DCE4F0;font-size:15px">Systems installed by a Diamond Contractor can qualify for Mitsubishi’s 12-year parts and compressor limited warranty.* <a href="/mitsubishi/" style="color:#F4901E;font-weight:700">See everything we do with Mitsubishi Electric →</a></p>
+    </div>
+  </section>
+
+  <!-- HUBS -->
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Residential HVAC services</p>
+      <h2>Heating, cooling and air quality services for Peninsula homes</h2>
+      <p class="ahsm-lead">Every system we install is sized room by room, and every recommendation comes as a written proposal.</p>
+      <div class="ahsm-grid3" style="margin-top:36px">
+        {hubs.map((h) => (
+          <a class="hub-card" href={h.href}><h3>{h.title}</h3><p>{h.text}</p><span>{h.cta} →</span></a>
+        ))}
+      </div>
+      <p class="ahsm-lead" style="margin-top:36px!important">We are not exclusive to one manufacturer. Alongside Mitsubishi Electric, we install and service:</p>
+      <div class="brand-row">
+        {site.brands.slice(1).map((b) => <span class="ahsm-chiptxt">{b}</span>)}
+        <a class="ahsm-chiptxt" href="/brands/">All brands →</a>
+      </div>
+      <p class="ahsm-note">*Limited warranty terms set by Mitsubishi Electric; product registration required.</p>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="ahsm-sec ahsm-mist ahsm-bleed">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Why Alternative HVAC Solutions</p>
+      <h2>Why Peninsula homeowners call us first</h2>
+      <div class="ahsm-grid3" style="margin-top:36px">
+        <article class="ahsm-card"><h3>{site.tenure} on the Peninsula</h3><p>Our crew has been serving residential and commercial customers here for more than four decades, on traditional systems and the newest heat pump technology.</p></article>
+        <article class="ahsm-card"><h3>Mitsubishi’s top dealer tier</h3><p>Diamond Contractor Elite recognizes training, installation quality and customer satisfaction — and it unlocks Mitsubishi’s extended warranty for you.</p></article>
+        <article class="ahsm-card"><h3>Sized room by room</h3><p>Your in-home estimate includes a room-by-room load calculation, so the system fits the house instead of a rule of thumb.</p></article>
+        <article class="ahsm-card"><h3>Rebates, maximized</h3><p>We identify every incentive your home qualifies for and help with the paperwork. <a class="ahsm-link" href="/rebates/">See current rebates</a>.</p></article>
+        <article class="ahsm-card"><h3>Two local offices</h3><p>San Carlos headquarters and a Half Moon Bay location, minutes from every Peninsula and Coastside neighborhood we serve.</p></article>
+        <article class="ahsm-card"><h3>Service after the install</h3><p>Our Extended Service Agreement covers routine maintenance so your system stays efficient and in warranty. <a class="ahsm-link" href="/service/extended-service-agreement/">How it works</a>.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <ServiceAreas
+    heading="Heating and air conditioning service across the San Francisco Peninsula"
+    lead="Based in San Carlos, our crews are minutes from every Peninsula city — and know each one’s permit and rebate rules."
+  />
+
+  <Faq items={faq} eyebrow="FAQ" heading="Peninsula heating & cooling questions, answered" />
+
+  <EstimateCta
+    heading="Request a free in-home HVAC estimate"
+    lead="Tell us what you need and a comfort advisor will follow up within one business day."
+    points={['No-pressure, written proposal', 'Rebate paperwork help', '12-year Mitsubishi warranty on qualifying installs*']}
+    context="home"
+  />
+</Base>
