@@ -1,0 +1,31 @@
+{
+  "title": "Heat Pump Installation & Service | SF Peninsula",
+  "description": "One all-electric system for heating and cooling. Heat pump installation, maintenance and repair from Burlingame to Los Altos. Free in-home estimates.",
+  "h1": "Heat Pump Installation & Service on the SF Peninsula",
+  "eyebrow": "Residential heat pumps",
+  "lead": "A heat pump heats and cools from the same system, and replaces a separate furnace and air conditioner.",
+  "cards": [
+    {
+      "href": "/heat-pump/selecting-a-heat-pump/",
+      "title": "Selecting a heat pump",
+      "text": "What to weigh when choosing size, efficiency and system type."
+    },
+    {
+      "href": "/heat-pump/dual-fuel-hybrid/",
+      "title": "Dual-fuel hybrid systems",
+      "text": "Pair a heat pump with a gas furnace for the coldest days."
+    },
+    {
+      "href": "/mitsubishi/heat-pumps/",
+      "title": "Mitsubishi heat pumps",
+      "text": "Hyper-Heating INVERTER® systems from a Diamond Contractor Elite."
+    }
+  ],
+  "cardsHeading": "Heat pump guides",
+  "crumbs": [
+    {
+      "name": "Heat Pumps",
+      "href": "/heat-pump/"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Is Your HVAC System Making Your Home Dusty?",
+  "description": "How filters, ducts and airflow affect dust in your home, and what your heating and cooling system can do about it.",
+  "h1": "Is Your HVAC System Making Your Home More Dusty?",
+  "eyebrow": "Resources",
+  "cards": [
+    {
+      "href": "/service/",
+      "title": "Service & maintenance",
+      "text": "Book a repair or tune-up."
+    },
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi Electric hub",
+      "text": "Mini-splits and heat pumps."
+    },
+    {
+      "href": "/resources/",
+      "title": "All resources",
+      "text": "More guides from our technicians."
+    }
+  ],
+  "published": "2025-02-20",
+  "crumbs": [
+    {
+      "name": "Resources",
+      "href": "/resources/"
+    },
+    {
+      "name": "Is Your HVAC System Making Your Home More Dusty?",
+      "href": "/resources/hvac-dusty-home/"
+    }
+  ]
+}

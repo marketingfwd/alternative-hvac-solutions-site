@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/service/troubleshooting.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/service/troubleshooting.json';
+import html from '../../ported/service/troubleshooting.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="service-troubleshooting" />

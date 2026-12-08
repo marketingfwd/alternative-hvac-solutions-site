@@ -1,0 +1,34 @@
+{
+  "title": "HVAC Maintenance Guide: Heat Pump, Furnace & AC",
+  "description": "What to do each season to keep your heat pump, furnace and air conditioner efficient and reliable, and what a professional tune-up covers.",
+  "h1": "HVAC Maintenance Guide for Peninsula Homes",
+  "eyebrow": "Resources",
+  "cards": [
+    {
+      "href": "/service/",
+      "title": "Service & maintenance",
+      "text": "Book a repair or tune-up."
+    },
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi Electric hub",
+      "text": "Mini-splits and heat pumps."
+    },
+    {
+      "href": "/resources/",
+      "title": "All resources",
+      "text": "More guides from our technicians."
+    }
+  ],
+  "published": "2024-07-17",
+  "crumbs": [
+    {
+      "name": "Resources",
+      "href": "/resources/"
+    },
+    {
+      "name": "HVAC Maintenance Guide for Peninsula Homes",
+      "href": "/resources/hvac-maintenance-guide/"
+    }
+  ]
+}

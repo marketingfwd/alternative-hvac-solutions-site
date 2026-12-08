@@ -1,0 +1,35 @@
+{
+  "title": "Eichler Home HVAC | Mitsubishi Ductless Mini-Splits | Peninsula",
+  "description": "Heating and air conditioning for Eichler and mid-century homes without ducts. Mitsubishi ductless mini-splits installed by a Diamond Contractor Elite.",
+  "h1": "Mitsubishi Ductless Mini-Splits for Eichler Homes",
+  "eyebrow": "Eichler & mid-century homes",
+  "lead": "Flat roofs, open beams and radiant floors leave no room for ducts. Ductless heat pumps add efficient heating and real air conditioning without changing the architecture.",
+  "cards": [
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi Electric hub",
+      "text": "Everything we install and service as a Diamond Contractor Elite."
+    },
+    {
+      "href": "/mitsubishi/ductless-mini-splits/",
+      "title": "Ductless mini-splits",
+      "text": "Room-by-room heating and cooling with no ductwork."
+    },
+    {
+      "href": "/mitsubishi/heat-pumps/",
+      "title": "Mitsubishi heat pumps",
+      "text": "Replace a gas furnace and AC with one all-electric system."
+    }
+  ],
+  "ctaHeading": "Request a free Eichler comfort assessment",
+  "crumbs": [
+    {
+      "name": "Mitsubishi",
+      "href": "/mitsubishi/"
+    },
+    {
+      "name": "Eichler Homes",
+      "href": "/mitsubishi/eichler-homes/"
+    }
+  ]
+}

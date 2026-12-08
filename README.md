@@ -43,20 +43,22 @@ to work locally, put `GHL_WEBHOOK_URL=...` in a `.dev.vars` file (it is gitignor
 
 ## Page status
 
-Built: `/`, `/mitsubishi/` and its three product spokes (ductless mini-splits, heat pumps,
-multi-zone controls), `/service-areas/` and four city pages (San Carlos, San Mateo,
-Palo Alto, Burlingame), `/request-hvac-estimate/`, `/thank-you/`, 404.
+38 pages are built. Three kinds:
 
-The spokes and city pages are ported from WordPress: their copy lives in `src/ported/`
-as HTML plus a JSON file (title, description, FAQ, call-to-action text), and the matching
-`.astro` page wraps it in the shared layout, FAQ and estimate form.
+- **Hand-built** (`src/pages/*.astro`): home, the Mitsubishi hub, service-areas hub,
+  resources index, projects, estimate form, thank-you, 404.
+- **Ported Mitsubishi spokes and four city pages**: copy in `src/ported/` as
+  `.top.html`, `.related.html` and `.json`.
+- **Ported content pages** using `src/layouts/Article.astro`: copy in `src/ported/<path>.html`
+  with titles, descriptions and link cards in the matching `.json`. This covers heat pumps,
+  service, commercial, resources articles, about, careers, the Eichler page, Menlo Park,
+  Redwood City, Half Moon Bay and the legal pages. Their wording is the old WordPress copy
+  and needs an editorial pass.
 
-Not built yet (navigation and redirects already point at them): `/mitsubishi/eichler-homes/`,
-`/heat-pump/` and spokes, `/rebates/`, `/air-conditioning/`, `/heating/`,
-`/indoor-air-quality/`, `/thermostats-zoning/`, `/brands/`, `/service/` and spokes, the
-Menlo Park, Redwood City and Half Moon Bay pages, `/commercial/`, `/resources/` and
-articles, `/projects/`, `/about/`, `/careers/`, legal pages. Set `built: true` on a city in
-`src/data/site.ts` when its page exists.
+Not built yet (navigation and redirects already point at them): `/rebates/`,
+`/air-conditioning/`, `/heating/`, `/indoor-air-quality/`, `/thermostats-zoning/`,
+`/brands/`. These need new writing. Set `built: true` on a city in `src/data/site.ts`
+when its page exists.
 
 ## Every page must have
 

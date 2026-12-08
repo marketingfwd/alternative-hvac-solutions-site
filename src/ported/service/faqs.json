@@ -1,0 +1,79 @@
+{
+  "title": "HVAC FAQs | Furnace, AC & Air Quality Questions",
+  "description": "Answers to common furnace, air conditioning and indoor air quality questions from the technicians at Alternative HVAC Solutions in San Carlos.",
+  "h1": "Heating & Air Conditioning FAQs",
+  "eyebrow": "Frequently asked questions",
+  "cards": [
+    {
+      "href": "/service/troubleshooting/",
+      "title": "Troubleshooting",
+      "text": "Things to check before you call."
+    },
+    {
+      "href": "/service/",
+      "title": "Service & maintenance",
+      "text": "Book a repair or tune-up."
+    },
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi FAQs",
+      "text": "Mini-split and heat pump questions."
+    }
+  ],
+  "crumbs": [
+    {
+      "name": "Service",
+      "href": "/service/"
+    },
+    {
+      "name": "FAQs",
+      "href": "/service/faqs/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "My pilot light is out, what should I do?",
+      "a": "Your Power Company will light it. If it will still not light, have them check thermostat and power."
+    },
+    {
+      "q": "My Pilot Light is on, but my furnace is not operating – what should I do?",
+      "a": "First, check for power, check fuses and/or ON-OFF switch. Next, check thermostat for proper setting. If none of these approaches work, call: 650-322-HEAT (4328) Alternative HVAC Solutions."
+    },
+    {
+      "q": "Why is my furnace blowing out cold air?",
+      "a": "It could be a thermostat problem, something is in the flue, transformer, or \"Main Board\"."
+    },
+    {
+      "q": "My furnace has a funny smell, what could it be?",
+      "a": "It could be dust, pet hair, and/or burning pollutants can cause an unpleasant odor. More seriously, it could be a gas leak."
+    },
+    {
+      "q": "How can I tell whether my furnace has a CARBON MONOXIDE leak?",
+      "a": "Have your power company or Alternative HVAC solutions come out to check for cracks in exchanger."
+    },
+    {
+      "q": "Why is my furnace so noisy?",
+      "a": "It could be a worn fan belt, bad bearings, or bearings in need of lubrication."
+    },
+    {
+      "q": "Why is my furnace so noisy?",
+      "a": "It could be a worn fan belt, bad bearings, or bearings in need of lubrication."
+    },
+    {
+      "q": "Why do the registers at the far end of my home have little or no air flow?",
+      "a": "The duct work could be leaking or the TRUNK LINE could be the wrong size."
+    },
+    {
+      "q": "My allergies seem to bother me a lot at home. What can I do?",
+      "a": "At least, change your AIR FILTERS. You might also consider having you AIR DUCTS cleaned. Much of the dust, mites and other debris that build up in the AIR DUCTS are circulated into the air of your home."
+    },
+    {
+      "q": "What are the benefits of an AIR FILTRATION system?",
+      "a": "An Air filtration system removes dust, pollen, spores, and smoke. It can also reduce the cost of Furnace and Air Conditioner maintenance."
+    },
+    {
+      "q": "What is a humidifier should we purchase for our home?",
+      "a": "It is very possible that more than one model humidifier may work for your home, and your contractor can help you choose the best for your application. The most qualified person to help you decide which humidifier will best fit your needs is your local HVAC contractor. They can recommend and install the best unit for your home based on its size, age and construction. In most cases, a service call will be needed to fix these problems, but some of them can be fixed without having to call a technician out. If you are experiencing a problem that requires attention, and if you are in our service area, you may e-mail our Service Department directly by clicking here or call us at (650) 322-4328 to schedule an appointment."
+    }
+  ]
+}

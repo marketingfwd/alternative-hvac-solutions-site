@@ -1,0 +1,34 @@
+{
+  "title": "San Mateo County History Museum HVAC Project | Alternative",
+  "description": "How Alternative HVAC Solutions upgraded the heating and cooling at the San Mateo County History Museum.",
+  "h1": "San Mateo County Museum",
+  "eyebrow": "Resources",
+  "cards": [
+    {
+      "href": "/service/",
+      "title": "Service & maintenance",
+      "text": "Book a repair or tune-up."
+    },
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi Electric hub",
+      "text": "Mini-splits and heat pumps."
+    },
+    {
+      "href": "/resources/",
+      "title": "All resources",
+      "text": "More guides from our technicians."
+    }
+  ],
+  "published": "2019-11-15",
+  "crumbs": [
+    {
+      "name": "Resources",
+      "href": "/resources/"
+    },
+    {
+      "name": "San Mateo County Museum",
+      "href": "/resources/san-mateo-county-museum-hvac/"
+    }
+  ]
+}

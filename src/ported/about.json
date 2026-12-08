@@ -1,0 +1,29 @@
+{
+  "title": "About Alternative HVAC Solutions | San Carlos HVAC Contractor",
+  "description": "A woman-owned HVAC contractor in San Carlos with over 40 years of Peninsula experience. Mitsubishi Diamond Contractor Elite. Meet the team.",
+  "h1": "About Alternative HVAC Solutions",
+  "eyebrow": "Our company",
+  "cards": [
+    {
+      "href": "/about/reviews/",
+      "title": "Reviews",
+      "text": "What Peninsula customers say, and where to review us."
+    },
+    {
+      "href": "/projects/",
+      "title": "Projects",
+      "text": "Photos from recent installations."
+    },
+    {
+      "href": "/careers/",
+      "title": "Careers",
+      "text": "Join our crew."
+    }
+  ],
+  "crumbs": [
+    {
+      "name": "About",
+      "href": "/about/"
+    }
+  ]
+}

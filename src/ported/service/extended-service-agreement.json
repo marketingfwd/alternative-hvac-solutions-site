@@ -1,0 +1,35 @@
+{
+  "title": "Extended Service Agreement | HVAC Maintenance Plan",
+  "description": "An annual, pre-scheduled tune-up and cleaning for your heating and air conditioning equipment. Fewer repairs, lower bills and priority scheduling.",
+  "h1": "Extended Service Agreement (ESA)",
+  "eyebrow": "Maintenance plan",
+  "cards": [
+    {
+      "href": "/service/",
+      "title": "Service & maintenance",
+      "text": "Repairs and tune-ups for every major brand."
+    },
+    {
+      "href": "/service/troubleshooting/",
+      "title": "Troubleshooting",
+      "text": "Things to check before you call."
+    },
+    {
+      "href": "/service/faqs/",
+      "title": "HVAC FAQs",
+      "text": "Common heating and cooling questions."
+    }
+  ],
+  "ctaHeading": "Sign up for an Extended Service Agreement",
+  "ctaLead": "Leave your details and we will call to set up your plan.",
+  "crumbs": [
+    {
+      "name": "Service",
+      "href": "/service/"
+    },
+    {
+      "name": "Extended Service Agreement",
+      "href": "/service/extended-service-agreement/"
+    }
+  ]
+}

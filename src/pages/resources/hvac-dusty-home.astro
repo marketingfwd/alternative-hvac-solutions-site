@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/resources/hvac-dusty-home.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/resources/hvac-dusty-home.json';
+import html from '../../ported/resources/hvac-dusty-home.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="resources-hvac-dusty-home" />

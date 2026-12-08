@@ -1,0 +1,71 @@
+---
+// Standard content page: header band, body copy with a sticky contact card,
+// optional link cards, then the estimate form.
+import Base from './Base.astro';
+import EstimateCta from '../components/EstimateCta.astro';
+import { site } from '../data/site';
+
+interface Card { href: string; title: string; text: string }
+interface Props {
+  title: string; description: string; h1: string;
+  eyebrow?: string; lead?: string;
+  crumbs: { name: string; href: string }[];
+  html: string;
+  cards?: Card[]; cardsHeading?: string;
+  schema?: object[];
+  published?: string; // ISO date, marks the page as an article
+  ctaHeading?: string; ctaLead?: string; context?: string;
+  noindex?: boolean;
+}
+const {
+  title, description, h1, eyebrow, lead, crumbs, html, cards = [], cardsHeading = 'Keep exploring',
+  schema = [], published, noindex = false, context = '',
+  ctaHeading = 'Request a free in-home HVAC estimate',
+  ctaLead = 'Tell us what you need and a comfort advisor will follow up within one business day.',
+} = Astro.props;
+const url = new URL(Astro.url.pathname, site.url).href;
+const article = published ? [{
+  '@type': 'Article', headline: h1, description, datePublished: published,
+  mainEntityOfPage: url,
+  author: { '@id': `${site.url}/#business` }, publisher: { '@id': `${site.url}/#business` },
+}] : [];
+---
+<Base title={title} description={description} crumbs={crumbs} schema={[...article, ...schema]} noindex={noindex}>
+  <section class="ahsm-mist ahsm-bleed art-head">
+    <div class="ahsm-wrap">
+      {eyebrow && <p class="ahsm-eyebrow">{eyebrow}</p>}
+      <h1>{h1}</h1>
+      {lead && <p class="ahsm-lead">{lead}</p>}
+      <div class="ahsm-row" style="margin-top:24px">
+        <a class="ahsm-btn ahsm-btn-primary" href="#estimate">Request a Free Estimate</a>
+        <a class="ahsm-btn ahsm-btn-outline" href={site.phoneHref}>Call {site.phone}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ahsm-bleed" style="background:#fff;padding:56px 0 72px">
+    <div class="ahsm-wrap art-body">
+      <article class="prose" set:html={html} />
+      <aside class="art-aside">
+        <img src="/images/mitsubishi-diamond-contractor-elite-logo.webp" width="400" height="153" alt="Mitsubishi Electric Diamond Contractor Elite" loading="lazy">
+        <p><strong>{site.tenureLine}.</strong></p>
+        <p>{site.license} · San Carlos &amp; Half Moon Bay</p>
+        <a class="ahsm-btn ahsm-btn-primary" href="#estimate">Free Estimate</a>
+        <a class="ahsm-link" href={site.phoneHref}>{site.phone}</a>
+      </aside>
+    </div>
+  </section>
+
+  {cards.length > 0 && (
+    <section class="ahsm-sec ahsm-mist ahsm-bleed">
+      <div class="ahsm-wrap">
+        <h2>{cardsHeading}</h2>
+        <div class="ahsm-grid3" style="margin-top:28px">
+          {cards.map((c) => <a class="hub-card" href={c.href}><h3>{c.title}</h3><p>{c.text}</p><span>Learn more →</span></a>)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  <EstimateCta heading={ctaHeading} lead={ctaLead} points={['No-pressure, written proposal', 'Rebate paperwork help', 'Local crews, two offices']} context={context} />
+</Base>

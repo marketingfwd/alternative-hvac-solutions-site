@@ -1,0 +1,35 @@
+{
+  "title": "Redwood City HVAC | Heat Pumps, AC & Furnace Repair",
+  "description": "Heat pump, air conditioning and furnace installation, service and repair in Redwood City, CA from a Mitsubishi Diamond Contractor Elite. Free in-home estimates.",
+  "h1": "Heating & Air Conditioning in Redwood City, CA",
+  "eyebrow": "Redwood City, CA",
+  "lead": "Installation, service and repair for Redwood City homes from our San Carlos headquarters.",
+  "cards": [
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi Electric hub",
+      "text": "Everything we install and service as a Diamond Contractor Elite."
+    },
+    {
+      "href": "/mitsubishi/ductless-mini-splits/",
+      "title": "Ductless mini-splits",
+      "text": "Room-by-room heating and cooling with no ductwork."
+    },
+    {
+      "href": "/mitsubishi/heat-pumps/",
+      "title": "Mitsubishi heat pumps",
+      "text": "Replace a gas furnace and AC with one all-electric system."
+    }
+  ],
+  "ctaHeading": "Request a free HVAC estimate in Redwood City",
+  "crumbs": [
+    {
+      "name": "Service Areas",
+      "href": "/service-areas/"
+    },
+    {
+      "name": "Redwood City",
+      "href": "/service-areas/redwood-city/"
+    }
+  ]
+}

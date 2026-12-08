@@ -1,0 +1,35 @@
+{
+  "title": "Mitsubishi CITY MULTI VRF Systems | Peninsula | Diamond Elite",
+  "description": "Mitsubishi CITY MULTI® two-pipe VRF heating and cooling for Peninsula offices, retail and mixed-use buildings, from a Diamond Contractor Elite.",
+  "h1": "Mitsubishi CITY MULTI® VRF Systems",
+  "eyebrow": "Mitsubishi Electric · Commercial VRF",
+  "cards": [
+    {
+      "href": "/commercial/",
+      "title": "Commercial HVAC",
+      "text": "Installation, service and repair."
+    },
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi Electric hub",
+      "text": "Residential mini-splits and heat pumps."
+    },
+    {
+      "href": "/mitsubishi/multi-zone-controls/",
+      "title": "Multi-zone & controls",
+      "text": "Zoning for homes."
+    }
+  ],
+  "ctaHeading": "Request a CITY MULTI® consultation",
+  "ctaLead": "Tell us about your building and we will follow up within one business day.",
+  "crumbs": [
+    {
+      "name": "Commercial",
+      "href": "/commercial/"
+    },
+    {
+      "name": "Mitsubishi CITY MULTI",
+      "href": "/commercial/mitsubishi-city-multi/"
+    }
+  ]
+}

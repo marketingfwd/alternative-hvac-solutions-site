@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import EstimateCta from '../components/EstimateCta.astro';
+import photos from '../data/projects.json';
+import dims from '../data/image-dims.json';
+const title = 'HVAC Project Photos | Alternative HVAC Solutions';
+const description = 'Photos from heating, air conditioning and heat pump installations by Alternative HVAC Solutions across the San Francisco Peninsula.';
+---
+<Base title={title} description={description} crumbs={[{ name: 'About', href: '/about/' }, { name: 'Projects', href: '/projects/' }]}>
+  <section class="ahsm-mist ahsm-bleed art-head">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Our work</p>
+      <h1>Project photos from Peninsula installations</h1>
+      <p class="ahsm-lead">A look at our crews, training and recent heating and cooling installations.</p>
+    </div>
+  </section>
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff">
+    <div class="ahsm-wrap">
+      <h2 style="margin-bottom:28px">Recent work</h2>
+      <div class="photo-grid">
+        {photos.map((p, i) => {
+          const [w, h] = (dims as Record<string, number[]>)[`content/${p}.webp`];
+          return <img src={`/images/content/${p}.webp`} width={w} height={h} alt={`Alternative HVAC Solutions project photo ${i + 1}`} loading="lazy">;
+        })}
+      </div>
+    </div>
+  </section>
+  <EstimateCta heading="Request a free in-home HVAC estimate" lead="Tell us what you need and a comfort advisor will follow up within one business day." context="projects" />
+</Base>

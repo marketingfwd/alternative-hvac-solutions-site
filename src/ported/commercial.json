@@ -1,0 +1,32 @@
+{
+  "title": "Commercial HVAC Installation & Repair | SF Peninsula",
+  "description": "Commercial heating, air conditioning and ventilation for Peninsula offices, retail and mixed-use buildings: design, installation, rooftop units and repair.",
+  "h1": "Commercial HVAC Installation, Service & Repair",
+  "eyebrow": "Commercial HVAC",
+  "lead": "Design, installation, maintenance and repair for Peninsula businesses.",
+  "cards": [
+    {
+      "href": "/commercial/mitsubishi-city-multi/",
+      "title": "Mitsubishi CITY MULTI® VRF",
+      "text": "Two-pipe VRF systems for offices and mixed-use buildings."
+    },
+    {
+      "href": "/service/",
+      "title": "Service & maintenance",
+      "text": "Maintenance agreements and repairs."
+    },
+    {
+      "href": "/about/",
+      "title": "About us",
+      "text": "Over 40 years on the Peninsula."
+    }
+  ],
+  "ctaHeading": "Request a commercial HVAC consultation",
+  "ctaLead": "Tell us about your building and we will follow up within one business day.",
+  "crumbs": [
+    {
+      "name": "Commercial",
+      "href": "/commercial/"
+    }
+  ]
+}

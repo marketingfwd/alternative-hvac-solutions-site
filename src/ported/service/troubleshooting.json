@@ -1,0 +1,35 @@
+{
+  "title": "HVAC Troubleshooting Guide | Furnace & AC | Alternative HVAC",
+  "description": "Furnace or air conditioner not working? Simple checks you can do yourself before calling for service, and when to stop and call a technician.",
+  "h1": "HVAC Troubleshooting: What to Check Before You Call",
+  "eyebrow": "Troubleshooting",
+  "cards": [
+    {
+      "href": "/service/",
+      "title": "Service & maintenance",
+      "text": "Book a repair or tune-up."
+    },
+    {
+      "href": "/service/faqs/",
+      "title": "HVAC FAQs",
+      "text": "Common heating and cooling questions."
+    },
+    {
+      "href": "/service/extended-service-agreement/",
+      "title": "Extended Service Agreement",
+      "text": "Annual tune-up and cleaning."
+    }
+  ],
+  "ctaHeading": "Still not working? Request a repair visit",
+  "ctaLead": "Tell us what is happening and we will get a technician scheduled.",
+  "crumbs": [
+    {
+      "name": "Service",
+      "href": "/service/"
+    },
+    {
+      "name": "Troubleshooting",
+      "href": "/service/troubleshooting/"
+    }
+  ]
+}

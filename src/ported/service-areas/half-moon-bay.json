@@ -1,0 +1,35 @@
+{
+  "title": "HVAC Services in Half Moon Bay, CA | Alternative HVAC Solutions",
+  "description": "Heat pump, heating and air conditioning installation and service in Half Moon Bay and the Coastside from our local office at 320 Grove St. Free estimates.",
+  "h1": "HVAC Services in Half Moon Bay, CA",
+  "eyebrow": "Half Moon Bay office · 320 Grove St",
+  "lead": "Local heating and cooling service for Half Moon Bay and the Coastside.",
+  "cards": [
+    {
+      "href": "/mitsubishi/",
+      "title": "Mitsubishi Electric hub",
+      "text": "Everything we install and service as a Diamond Contractor Elite."
+    },
+    {
+      "href": "/mitsubishi/ductless-mini-splits/",
+      "title": "Ductless mini-splits",
+      "text": "Room-by-room heating and cooling with no ductwork."
+    },
+    {
+      "href": "/mitsubishi/heat-pumps/",
+      "title": "Mitsubishi heat pumps",
+      "text": "Replace a gas furnace and AC with one all-electric system."
+    }
+  ],
+  "ctaHeading": "Request a free HVAC estimate in Half Moon Bay",
+  "crumbs": [
+    {
+      "name": "Service Areas",
+      "href": "/service-areas/"
+    },
+    {
+      "name": "Half Moon Bay",
+      "href": "/service-areas/half-moon-bay/"
+    }
+  ]
+}

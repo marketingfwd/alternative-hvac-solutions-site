@@ -1,0 +1,33 @@
+{
+  "title": "Dual-Fuel Hybrid Heat Pump Systems | Alternative HVAC Solutions",
+  "description": "How a dual-fuel hybrid system pairs an electric heat pump with a gas furnace, when it makes sense on the Peninsula, and what it costs to run.",
+  "h1": "Dual-Fuel Hybrid Heating & Cooling Systems",
+  "eyebrow": "Heat pump + furnace",
+  "cards": [
+    {
+      "href": "/heat-pump/",
+      "title": "Heat pumps overview",
+      "text": "How heat pumps work and where we install them."
+    },
+    {
+      "href": "/heat-pump/selecting-a-heat-pump/",
+      "title": "Selecting a heat pump",
+      "text": "Sizing, efficiency and system types."
+    },
+    {
+      "href": "/mitsubishi/heat-pumps/",
+      "title": "Mitsubishi heat pumps",
+      "text": "All-electric whole-home systems."
+    }
+  ],
+  "crumbs": [
+    {
+      "name": "Heat Pumps",
+      "href": "/heat-pump/"
+    },
+    {
+      "name": "Dual-Fuel Hybrid Systems",
+      "href": "/heat-pump/dual-fuel-hybrid/"
+    }
+  ]
+}

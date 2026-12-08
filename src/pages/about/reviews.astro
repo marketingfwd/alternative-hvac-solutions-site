@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/about/reviews.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/about/reviews.json';
+import html from '../../ported/about/reviews.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="about-reviews" />

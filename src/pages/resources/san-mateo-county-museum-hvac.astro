@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/resources/san-mateo-county-museum-hvac.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/resources/san-mateo-county-museum-hvac.json';
+import html from '../../ported/resources/san-mateo-county-museum-hvac.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="resources-san-mateo-county-museum-hvac" />

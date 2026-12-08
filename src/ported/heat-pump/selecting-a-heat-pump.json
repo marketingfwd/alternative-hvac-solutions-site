@@ -1,0 +1,33 @@
+{
+  "title": "How to Select a Heat Pump | Buying Guide | Alternative HVAC",
+  "description": "A plain-language guide to choosing a heat pump: sizing, efficiency ratings, system types and what to ask your installer before you buy.",
+  "h1": "How to Select a Heat Pump for Your Home",
+  "eyebrow": "Heat pump buying guide",
+  "cards": [
+    {
+      "href": "/heat-pump/",
+      "title": "Heat pumps overview",
+      "text": "How heat pumps work and where we install them."
+    },
+    {
+      "href": "/mitsubishi/heat-pumps/",
+      "title": "Mitsubishi heat pumps",
+      "text": "Whole-home Hyper-Heat systems."
+    },
+    {
+      "href": "/heat-pump/dual-fuel-hybrid/",
+      "title": "Dual-fuel hybrid systems",
+      "text": "Heat pump plus furnace."
+    }
+  ],
+  "crumbs": [
+    {
+      "name": "Heat Pumps",
+      "href": "/heat-pump/"
+    },
+    {
+      "name": "Selecting a Heat Pump",
+      "href": "/heat-pump/selecting-a-heat-pump/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "title": "HVAC Service, Repair & Maintenance | SF Peninsula",
+  "description": "Heating and air conditioning repair, seasonal tune-ups and preventative maintenance across the SF Peninsula. We service all major brands. Call (650) 322-4328.",
+  "h1": "HVAC Service, Repair & Maintenance",
+  "eyebrow": "Service & maintenance",
+  "lead": "Repairs, seasonal tune-ups and maintenance agreements for every major brand.",
+  "cards": [
+    {
+      "href": "/service/extended-service-agreement/",
+      "title": "Extended Service Agreement",
+      "text": "An annual, pre-scheduled tune-up and cleaning."
+    },
+    {
+      "href": "/service/troubleshooting/",
+      "title": "Troubleshooting",
+      "text": "Things to check before you call for service."
+    },
+    {
+      "href": "/service/faqs/",
+      "title": "HVAC FAQs",
+      "text": "Answers to common heating and cooling questions."
+    }
+  ],
+  "ctaHeading": "Request HVAC service or a tune-up",
+  "ctaLead": "Tell us what is going on and we will get a technician scheduled.",
+  "cardsHeading": "Service resources",
+  "crumbs": [
+    {
+      "name": "Service",
+      "href": "/service/"
+    }
+  ]
+}

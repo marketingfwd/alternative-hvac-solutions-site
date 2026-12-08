@@ -38,16 +38,16 @@ export const site = {
 export const cities = [
   { name: 'San Carlos', slug: 'san-carlos', badge: 'HQ', built: true },
   { name: 'San Mateo', slug: 'san-mateo', built: true },
-  { name: 'Redwood City', slug: 'redwood-city', built: false },
+  { name: 'Redwood City', slug: 'redwood-city', built: true },
   { name: 'Palo Alto', slug: 'palo-alto', built: true },
-  { name: 'Menlo Park', slug: 'menlo-park', built: false },
+  { name: 'Menlo Park', slug: 'menlo-park', built: true },
   { name: 'Burlingame', slug: 'burlingame', built: true },
   { name: 'Belmont', slug: 'belmont', built: false },
   { name: 'Atherton', slug: 'atherton', built: false },
   { name: 'Foster City', slug: 'foster-city', built: false },
   { name: 'Los Altos', slug: 'los-altos', built: false },
   { name: 'Portola Valley', slug: 'portola-valley', built: false },
-  { name: 'Half Moon Bay', slug: 'half-moon-bay', badge: 'Office', built: false },
+  { name: 'Half Moon Bay', slug: 'half-moon-bay', badge: 'Office', built: true },
 ];
 
 export const corridor = [

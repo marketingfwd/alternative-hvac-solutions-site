@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import EstimateCta from '../../components/EstimateCta.astro';
+import articles from '../../data/articles.json';
+const title = 'HVAC Resources & Guides | Alternative HVAC Solutions';
+const description = 'Heating, cooling and heat pump guides from the technicians at Alternative HVAC Solutions: maintenance, air quality, Eichler homes and more.';
+const fmt = (d: string) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+---
+<Base title={title} description={description} crumbs={[{ name: 'Resources', href: '/resources/' }]}>
+  <section class="ahsm-mist ahsm-bleed art-head">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Resources</p>
+      <h1>Heating &amp; cooling guides for Peninsula homeowners</h1>
+      <p class="ahsm-lead">Practical advice from our technicians on maintenance, air quality and choosing the right system.</p>
+    </div>
+  </section>
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff">
+    <div class="ahsm-wrap">
+      <h2 style="margin-bottom:28px">Latest guides</h2>
+      <div class="post-list">
+        {articles.map((a) => (
+          <a class="hub-card" href={a.href}>
+            <small style="color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:12px">{fmt(a.date)}</small>
+            <h3>{a.title}</h3><p>{a.text}</p><span>Read the guide →</span>
+          </a>
+        ))}
+        <a class="hub-card" href="/mitsubishi/eichler-homes/">
+          <small style="color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:12px">Mitsubishi Electric</small>
+          <h3>Mitsubishi Ductless Mini-Splits for Eichler Homes</h3><p>Heating and air conditioning for flat-roof, radiant-floor homes without adding ducts.</p><span>Read the guide →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+  <EstimateCta heading="Request a free in-home HVAC estimate" lead="Tell us what you need and a comfort advisor will follow up within one business day." context="resources" />
+</Base>

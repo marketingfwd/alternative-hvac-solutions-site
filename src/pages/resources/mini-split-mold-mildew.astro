@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/resources/mini-split-mold-mildew.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/resources/mini-split-mold-mildew.json';
+import html from '../../ported/resources/mini-split-mold-mildew.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="resources-mini-split-mold-mildew" />

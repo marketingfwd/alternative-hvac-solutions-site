@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/resources/peninsula-heat-pump-upgrade.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/resources/peninsula-heat-pump-upgrade.json';
+import html from '../../ported/resources/peninsula-heat-pump-upgrade.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="resources-peninsula-heat-pump-upgrade" />

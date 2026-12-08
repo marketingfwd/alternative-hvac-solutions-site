@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/commercial/mitsubishi-city-multi.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/commercial/mitsubishi-city-multi.json';
+import html from '../../ported/commercial/mitsubishi-city-multi.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="commercial-mitsubishi-city-multi" />

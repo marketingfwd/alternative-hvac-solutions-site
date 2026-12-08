@@ -37,8 +37,9 @@ from,to
 /residential/green-hvac-solutions/energy-upgrade/,/rebates/
 /residential/green-hvac-solutions/home-efficiency-genie-program/,/rebates/
 /service/pre-service-checklist/,/service/
-/glossary/,/service/hvac-glossary/
-/glossary-2/,/service/hvac-glossary/
+/glossary/,/service/faqs/
+/glossary-2/,/service/faqs/
+/service/hvac-glossary/,/service/faqs/
 /commercial/commercial-installation-service/,/commercial/
 /commercial/commercial-hvac-repair/,/commercial/
 /commercial/light-commercial/,/commercial/

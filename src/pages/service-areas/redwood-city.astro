@@ -1,0 +1,9 @@
+---
+// Copy lives in src/ported/service-areas/redwood-city.html (body) and .json (titles, cards).
+import Article from '../../layouts/Article.astro';
+import { faqSchema } from '../../data/schema';
+import meta from '../../ported/service-areas/redwood-city.json';
+import html from '../../ported/service-areas/redwood-city.html?raw';
+const schema = 'faq' in meta ? [faqSchema((meta as any).faq)] : [];
+---
+<Article {...meta} html={html} schema={schema} context="service-areas-redwood-city" />
