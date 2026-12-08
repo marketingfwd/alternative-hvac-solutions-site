@@ -33,7 +33,7 @@ const graph = [
     url: abs('/'),
     telephone: site.phoneE164,
     image: abs(ogImage),
-    logo: abs('/images/alternative-hvac-solutions-logo.png'),
+    logo: abs('/images/alternative-hvac-solutions-logo.webp'),
     address: address(hq),
     areaServed: ['San Carlos', 'San Mateo', 'Burlingame', 'Belmont', 'Foster City', 'Redwood City', 'Atherton', 'Menlo Park', 'Palo Alto', 'Portola Valley', 'Los Altos', 'Half Moon Bay']
       .map((name) => ({ '@type': 'City', name: `${name}, CA` })),
@@ -106,6 +106,7 @@ const jsonLd = JSON.stringify({ '@context': 'https://schema.org', '@graph': grap
 <script is:inline define:vars={{ gtmId: site.gtmId }}>
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',gtmId);
 </script>
+<slot name="preload" />
 <slot name="head" />
 </head>
 <body class="ahsm">
