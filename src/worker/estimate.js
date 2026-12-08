@@ -1,6 +1,6 @@
-// Cloudflare Pages Function: receives the estimate form and forwards it to a
-// GoHighLevel inbound webhook, then redirects to /thank-you/ (the conversion URL).
-// Set GHL_WEBHOOK_URL in Cloudflare Pages > Settings > Variables and Secrets.
+// Receives the estimate form and forwards it to a GoHighLevel inbound webhook,
+// then redirects to /thank-you/ (the conversion URL).
+// GHL_WEBHOOK_URL is a secret set on the Worker in the Cloudflare dashboard.
 
 const NEEDS = {
   install: 'New HVAC Installation',
@@ -17,7 +17,7 @@ const page = (status, title, body) =>
 
 const clean = (v, max = 300) => String(v ?? '').trim().slice(0, max);
 
-export async function onRequestPost({ request, env }) {
+export async function handleEstimate(request, env) {
   let form;
   try {
     form = await request.formData();

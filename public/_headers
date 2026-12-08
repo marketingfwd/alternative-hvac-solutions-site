@@ -8,3 +8,7 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   X-Frame-Options: SAMEORIGIN
+
+# Keep the workers.dev preview addresses out of search results.
+https://:name.:account.workers.dev/*
+  X-Robots-Tag: noindex

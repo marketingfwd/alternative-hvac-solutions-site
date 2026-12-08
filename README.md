@@ -1,7 +1,7 @@
 # alternativehvacs.com
 
 Static site for Alternative HVAC Solutions, built with [Astro](https://astro.build) and
-deployed on Cloudflare Pages. It replaces the WordPress site; the design system is lifted
+deployed on Cloudflare Workers. It replaces the WordPress site; the design system is lifted
 from the live `/mitsubishi/` hub.
 
 ## Run it
@@ -12,13 +12,19 @@ npm run dev      # http://localhost:4321
 npm run build    # writes dist/ and regenerates public/_redirects
 ```
 
-## Cloudflare Pages settings
+## Cloudflare settings
+
+The site runs as a Cloudflare Worker with static assets (not a Pages project).
+`wrangler.jsonc` holds the configuration.
 
 - Build command: `npm run build`
-- Output directory: `dist`
-- Environment variable (secret): `GHL_WEBHOOK_URL`, the GoHighLevel inbound webhook that
-  receives estimate requests. Without it the form shows an error and asks the visitor to call.
+- Deploy command: `npx wrangler deploy`
+- Secret: `GHL_WEBHOOK_URL`, the GoHighLevel inbound webhook that receives estimate
+  requests. Without it the form shows an error and asks the visitor to call.
 - Check that the zone is not blocking AI crawlers (Security > Bots), or `robots.txt` is moot.
+
+`npm run preview` builds the site and serves it locally through the Worker. For the form
+to work locally, put `GHL_WEBHOOK_URL=...` in a `.dev.vars` file (it is gitignored).
 
 ## Where things live
 
@@ -29,7 +35,8 @@ npm run build    # writes dist/ and regenerates public/_redirects
 | `src/styles/site.css` | Header, footer, estimate form |
 | `src/layouts/Base.astro` | Head tags, Open Graph, JSON-LD graph, GTM |
 | `src/components/EstimateForm.astro` | Branching "How can we help?" form |
-| `functions/api/estimate.js` | Form handler: validates, posts to GHL, redirects to `/thank-you/` |
+| `src/worker/` | Worker entry and the form handler: validates, posts to GHL, redirects to `/thank-you/` |
+| `wrangler.jsonc` | Worker and static-asset configuration |
 | `redirects.csv` | Every 301 from the old WordPress URLs |
 | `public/llms.txt`, `public/robots.txt` | AI and search crawler files |
 | `IMAGES.md` | Images still to be copied from WordPress |

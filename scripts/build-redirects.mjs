@@ -1,4 +1,4 @@
-// Builds public/_redirects (Cloudflare Pages format) from redirects.csv.
+// Builds public/_redirects (Cloudflare _redirects format) from redirects.csv.
 // Each exact rule is written with and without its trailing slash. Exact rules
 // come first, wildcard rules last, so the specific mapping always wins.
 import { readFileSync, writeFileSync } from 'node:fs';
