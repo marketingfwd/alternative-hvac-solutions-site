@@ -43,10 +43,10 @@ to work locally, put `GHL_WEBHOOK_URL=...` in a `.dev.vars` file (it is gitignor
 
 ## Page status
 
-38 pages are built. Three kinds:
+39 pages are built. Three kinds:
 
 - **Hand-built** (`src/pages/*.astro`): home, the Mitsubishi hub, service-areas hub,
-  resources index, projects, estimate form, thank-you, 404.
+  resources index, projects, rebates, estimate form, thank-you, 404.
 - **Ported Mitsubishi spokes and four city pages**: copy in `src/ported/` as
   `.top.html`, `.related.html` and `.json`.
 - **Ported content pages** using `src/layouts/Article.astro`: copy in `src/ported/<path>.html`
@@ -55,10 +55,15 @@ to work locally, put `GHL_WEBHOOK_URL=...` in a `.dev.vars` file (it is gitignor
   Redwood City, Half Moon Bay and the legal pages. Their wording is the old WordPress copy
   and needs an editorial pass.
 
-Not built yet (navigation and redirects already point at them): `/rebates/`,
+Not built yet (navigation and redirects already point at them):
 `/air-conditioning/`, `/heating/`, `/indoor-air-quality/`, `/thermostats-zoning/`,
 `/brands/`. These need new writing. Set `built: true` on a city in `src/data/site.ts`
 when its page exists.
+
+## Rebates page
+
+`src/pages/rebates.astro` and `src/data/faq-rebates.json` hold dated program amounts.
+Re-check each program's own page before changing a figure, and update the `checked` date.
 
 ## Every page must have
 

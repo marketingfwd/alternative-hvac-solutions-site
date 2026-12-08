@@ -1,9 +1,30 @@
 [
-  {"q": "Which Peninsula cities does Alternative HVAC Solutions serve?", "a": "We serve the San Francisco Peninsula from our San Carlos headquarters and our Half Moon Bay office, including San Mateo, Burlingame, Belmont, Foster City, Redwood City, Atherton, Menlo Park, Palo Alto, Portola Valley and Los Altos."},
-  {"q": "Do you only install Mitsubishi Electric systems?", "a": "No. We are a Mitsubishi Electric Diamond Contractor Elite, and Mitsubishi heat pumps and mini-splits are what we recommend most often for Peninsula homes. We also install and service Trane, Carrier, Bryant and Daikin equipment, and we recommend whatever fits your home best."},
-  {"q": "What does Mitsubishi Electric Diamond Contractor Elite mean?", "a": "It is Mitsubishi Electric's top tier for independent dealers, recognizing training, installation quality and customer satisfaction. Homeowners who use a Diamond Contractor can qualify for Mitsubishi's extended 12-year limited warranty."},
-  {"q": "Is an estimate for a new heating or cooling system free?", "a": "Yes. An in-home estimate for a new system is free. A comfort advisor measures your home, sizes the system room by room and gives you a written, itemized proposal that shows the rebates you qualify for."},
-  {"q": "Can a heat pump replace both my gas furnace and my air conditioner?", "a": "Yes. A heat pump heats and cools from the same system, so one installation replaces a separate furnace and air conditioner. Mitsubishi Hyper-Heating INVERTER® (H2i®) systems are designed for climates far colder than the Peninsula."},
-  {"q": "Do you help with Bay Area heat pump rebates?", "a": "Yes. Peninsula Clean Energy and BayREN offer incentives for eligible customers switching to heat pumps, and 0% financing may be available. Programs change often, so your written estimate lists every incentive you currently qualify for and we help with the paperwork."},
-  {"q": "Are you licensed in California?", "a": "Yes. Alternative HVAC Solutions, Inc. holds California contractor license #967878."}
+  {
+    "q": "Which Peninsula cities does Alternative HVAC Solutions serve?",
+    "a": "We serve the San Francisco Peninsula from our San Carlos headquarters and our Half Moon Bay office, including San Mateo, Burlingame, Belmont, Foster City, Redwood City, Atherton, Menlo Park, Palo Alto, Portola Valley and Los Altos."
+  },
+  {
+    "q": "Do you only install Mitsubishi Electric systems?",
+    "a": "No. We are a Mitsubishi Electric Diamond Contractor Elite, and Mitsubishi heat pumps and mini-splits are what we recommend most often for Peninsula homes. We also install and service Trane, Carrier, Bryant and Daikin equipment, and we recommend whatever fits your home best."
+  },
+  {
+    "q": "What does Mitsubishi Electric Diamond Contractor Elite mean?",
+    "a": "It is Mitsubishi Electric's top tier for independent dealers, recognizing training, installation quality and customer satisfaction. Homeowners who use a Diamond Contractor can qualify for Mitsubishi's extended 12-year limited warranty."
+  },
+  {
+    "q": "Is an estimate for a new heating or cooling system free?",
+    "a": "Yes. An in-home estimate for a new system is free. A comfort advisor measures your home, sizes the system room by room and gives you a written, itemized proposal that shows the rebates you qualify for."
+  },
+  {
+    "q": "Can a heat pump replace both my gas furnace and my air conditioner?",
+    "a": "Yes. A heat pump heats and cools from the same system, so one installation replaces a separate furnace and air conditioner. Mitsubishi Hyper-Heating INVERTER® (H2i®) systems are designed for climates far colder than the Peninsula."
+  },
+  {
+    "q": "Do you help with Bay Area heat pump rebates?",
+    "a": "Yes. WestLight Energy (formerly Peninsula Clean Energy), City of Palo Alto Utilities and Silicon Valley Clean Energy each pay rebates for replacing gas heat with a heat pump, and several add-on rebates stack on top. Programs change often, so your written estimate lists every incentive you currently qualify for and we help with the paperwork."
+  },
+  {
+    "q": "Are you licensed in California?",
+    "a": "Yes. Alternative HVAC Solutions, Inc. holds California contractor license #967878."
+  }
 ]

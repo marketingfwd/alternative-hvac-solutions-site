@@ -1,0 +1,168 @@
+---
+// Rebate facts change often. Each figure below was checked against the program's own
+// page or terms on the date in `checked`. Re-verify before editing amounts.
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import EstimateCta from '../components/EstimateCta.astro';
+import faq from '../data/faq-rebates.json';
+import { faqSchema } from '../data/schema';
+import { site } from '../data/site';
+
+const checked = 'December 8, 2026';
+const title = 'Bay Area Heat Pump Rebates 2026 | SF Peninsula Guide';
+const description = 'Which heat pump rebates are open on the SF Peninsula: WestLight Energy, Palo Alto Utilities, SVCE, Los Altos and Clean HEET, and how they stack.';
+
+const open = [
+  { area: 'San Mateo County cities', who: 'WestLight Energy (formerly Peninsula Clean Energy)', hvac: '$1,500 per system, up to two', extra: '+$1,000 CARE/FERA bonus · +$1,000 panel upgrade · 0% loan up to $10,000' },
+  { area: 'Palo Alto', who: 'City of Palo Alto Utilities', hvac: '$2,500 ($5,000 income-eligible)', extra: 'Add-ons for wiring, permit fees and gas meter removal' },
+  { area: 'Los Altos', who: 'Silicon Valley Clean Energy + City of Los Altos', hvac: '$2,000 + $1,000 city rebate', extra: '+$1,000 income-qualified · +$1,000 panel upgrade' },
+  { area: 'Mountain View', who: 'Silicon Valley Clean Energy', hvac: '$2,000 ($3,000 income-qualified)', extra: '+$1,000 panel upgrade · +$500 gas meter removal' },
+  { area: 'Anywhere in the Bay Area', who: 'Bay Area Air District · Clean HEET', hvac: 'Up to $15,000 when replacing a wood stove or fireplace', extra: '+$10,000 low-income · apply by March 10, 2027' },
+];
+const closed = [
+  { name: 'Federal tax credit (Section 25C)', status: 'Ended', note: 'No credit for equipment placed in service after December 31, 2025.' },
+  { name: 'HEEHRA (income-qualified, up to $8,000)', status: 'Fully reserved', note: 'Single-family funding fully reserved statewide since February 24, 2026. New requests join a waitlist.' },
+  { name: 'TECH Clean California', status: 'Fully reserved', note: 'General single-family heat pump incentives are reported as not accepting new reservations.' },
+  { name: 'BayREN', status: 'Income-qualified only', note: 'The EASE Home program serves PG&E customers at or below 120% of area median income in homes built before 2010.' },
+];
+---
+<Base title={title} description={description} crumbs={[{ name: 'Rebates', href: '/rebates/' }]} schema={[faqSchema(faq)]}>
+  <section class="ahsm-mist ahsm-bleed art-head">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Heat pump rebates · Checked {checked}</p>
+      <h1>Bay Area heat pump rebates for SF Peninsula homes</h1>
+      <p class="ahsm-lead">The big federal and state incentives have closed, but local programs still pay $1,500 to $5,000 toward a heat pump, and more when rebates stack. Which ones you get depends on your city, your income and what you are replacing.</p>
+      <div class="ahsm-row" style="margin-top:24px">
+        <a class="ahsm-btn ahsm-btn-primary" href="#estimate">Get My Rebates Itemized</a>
+        <a class="ahsm-btn ahsm-btn-outline" href={site.phoneHref}>Call {site.phone}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Open now</p>
+      <h2>Heat pump HVAC rebates by city</h2>
+      <p class="ahsm-lead">Your rebate follows your electricity provider. All of these are for replacing gas or other fossil-fuel heating with an all-electric heat pump.</p>
+      <div class="rb-table" role="region" aria-label="Open heat pump rebates by city" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Where you live</th><th scope="col">Program</th><th scope="col">Heat pump HVAC rebate</th><th scope="col">Stacks with</th></tr></thead>
+          <tbody>
+            {open.map((r) => <tr><th scope="row">{r.area}</th><td>{r.who}</td><td class="rb-amt">{r.hvac}</td><td>{r.extra}</td></tr>)}
+          </tbody>
+        </table>
+      </div>
+      <p class="ahsm-note">Amounts are from each program’s published terms as of {checked}. Programs are first-come, first-served and change without much notice. Combined rebates generally cannot exceed the cost of the project.</p>
+    </div>
+  </section>
+
+  <section class="ahsm-sec ahsm-mist ahsm-bleed">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Program details</p>
+      <h2>What each Peninsula rebate program pays</h2>
+      <div class="ahsm-grid3" style="margin-top:32px">
+        <article class="ahsm-card">
+          <h3>WestLight Energy</h3>
+          <p><strong>Burlingame, San Mateo, Foster City, Belmont, San Carlos, Redwood City, Atherton, Menlo Park, Portola Valley, Half Moon Bay.</strong></p>
+          <ul class="rb-list">
+            <li>$1,500 per heat pump HVAC system replacing gas, propane, oil or wood heat. Up to two per electric account.</li>
+            <li>$1,000 bonus per system for CARE or FERA customers.</li>
+            <li>$1,000 bonus for an electrical panel upgrade done within six months.</li>
+            <li>$3,500 for a heat pump water heater replacing gas.</li>
+            <li>0% loans up to $10,000.</li>
+          </ul>
+          <p>Old gas equipment must be removed or capped. Apply within 90 days of installation. Formerly Peninsula Clean Energy; the name changed July 1, 2026.</p>
+          <p><a class="ahsm-link" href="https://www.westlightenergy.org/" rel="noopener">WestLight Energy →</a></p>
+        </article>
+        <article class="ahsm-card">
+          <h3>City of Palo Alto Utilities</h3>
+          <p><strong>Palo Alto.</strong></p>
+          <ul class="rb-list">
+            <li>$2,500 for heat pump HVAC replacing a gas or fossil-fuel heater. $5,000 for income-eligible residents.</li>
+            <li>$3,500 for a heat pump water heater replacing gas.</li>
+            <li>Add-on rebates for new circuits and wiring, plus $662 toward each eligible permit.</li>
+          </ul>
+          <p>Apply through the CPAU Rebate Hub before work begins. You can choose your own contractor.</p>
+          <p><a class="ahsm-link" href="https://www.paloalto.gov/Departments/Utilities/Electrification/Electrify-My-Home/Choose-Your-Own-Contractor/Rebate-Hub" rel="noopener">CPAU Rebate Hub →</a> · <a class="ahsm-link" href="/service-areas/palo-alto/">Palo Alto page</a></p>
+        </article>
+        <article class="ahsm-card">
+          <h3>Silicon Valley Clean Energy</h3>
+          <p><strong>Los Altos, Mountain View.</strong></p>
+          <ul class="rb-list">
+            <li>$2,000 for heat pump HVAC replacing a gas furnace. $3,000 income-qualified.</li>
+            <li>Los Altos residents: a further $1,000 from the city, paid after installation while funds last.</li>
+            <li>$2,500 for a heat pump water heater replacing gas. Mountain View residents get an additional city rebate.</li>
+            <li>Add-ons: $1,000 panel upgrade, $500 gas meter removal.</li>
+          </ul>
+          <p>Approval is required before installation. Reservations are generally held for 120 days.</p>
+          <p><a class="ahsm-link" href="https://www.svcleanenergy.org/home-rebates/" rel="noopener">SVCE home rebates →</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff">
+    <div class="ahsm-wrap ahsm-cov">
+      <div class="ahsm-cov-main">
+        <p class="ahsm-eyebrow">Wood stoves &amp; fireplaces</p>
+        <h2>Clean HEET: up to $15,000 to replace wood heat with a heat pump</h2>
+        <p class="ahsm-lead">The Bay Area Air District pays homeowners to remove a wood-burning stove, insert or fireplace and install an electric heat pump in its place. It is open to homeowners across the Bay Area.</p>
+        <ul class="rb-list" style="margin-top:20px">
+          <li>Up to $15,000 replacing a wood or pellet stove or insert made in 2014 or earlier.</li>
+          <li>Up to $12,000 replacing an open-hearth or free-standing fireplace.</li>
+          <li>Up to $10,000 replacing a 2015–2019 wood stove or insert.</li>
+          <li>+$3,000 for a second device, and +$10,000 for low-income households.</li>
+        </ul>
+        <p class="ahsm-note">Applications close March 10, 2027 at 5:00 pm. The program does not reimburse work already performed, so apply and wait for approval before installation. Because it comes from the Air District and not your electricity provider, ask us how it combines with your local rebate.</p>
+        <p style="margin-top:14px!important"><a class="ahsm-link" href="https://www.baaqmd.gov/en/Funding-and-Incentives/Residents/Clean-HEET-Program" rel="noopener">Clean HEET program →</a></p>
+      </div>
+      <div class="ahsm-corr">
+        <div class="ahsm-corr-t">How rebates stack</div>
+        <ol>
+          <li class="hq">Core rebate from your electricity provider</li>
+          <li>Add-ons: panel upgrade, wiring, permit</li>
+          <li>City rebate, where your city offers one</li>
+          <li>Income-qualified bonus</li>
+          <li>Clean HEET, if you are replacing wood heat</li>
+        </ol>
+        <div class="ahsm-corr-f">Combined rebates generally cannot exceed the <strong style="color:#1B3B70">project cost</strong>.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="ahsm-sec ahsm-mist ahsm-bleed">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Closed or limited</p>
+      <h2>Rebates you may have read about that are no longer available</h2>
+      <p class="ahsm-lead">A lot of rebate advice online is out of date. These are the programs people ask us about most.</p>
+      <div class="rb-table" role="region" aria-label="Closed or limited rebate programs" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Program</th><th scope="col">Status</th><th scope="col">What that means</th></tr></thead>
+          <tbody>{closed.map((r) => <tr><th scope="row">{r.name}</th><td class="rb-amt">{r.status}</td><td>{r.note}</td></tr>)}</tbody>
+        </table>
+      </div>
+      <p class="ahsm-note">Status as of {checked}. We re-check every program when we prepare your estimate, because funding does reopen.</p>
+    </div>
+  </section>
+
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">How we help</p>
+      <h2>Start with a free in-home estimate and we’ll map every rebate</h2>
+      <div class="ahsm-grid3" style="margin-top:32px">
+        <article class="ahsm-card"><h3>1. We assess your home</h3><p>A comfort advisor measures your home room by room and notes what you are replacing, which decides the programs you qualify for.</p></article>
+        <article class="ahsm-card"><h3>2. We itemize your rebates</h3><p>Your written proposal lists each rebate and add-on that applies, including the ones that stack and any that need approval before work starts.</p></article>
+        <article class="ahsm-card"><h3>3. We help you claim them</h3><p>We supply the invoices, equipment details and permit documents each program asks for, and help you submit the applications.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <Faq items={faq} eyebrow="Rebate FAQ" heading="Peninsula heat pump rebate questions" />
+
+  <EstimateCta
+    heading="Request a free in-home estimate and rebate review"
+    lead="Choose “New HVAC installation” and we’ll show you every rebate your home qualifies for, including the ones that stack."
+    points={['Every rebate itemized on your proposal', 'Pre-approval handled before work starts', 'Rebate paperwork help']}
+    context="rebates"
+  />
+</Base>
