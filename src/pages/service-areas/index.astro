@@ -1,0 +1,55 @@
+---
+import Base from '../../layouts/Base.astro';
+import ServiceAreas from '../../components/ServiceAreas.astro';
+import EstimateCta from '../../components/EstimateCta.astro';
+import { site } from '../../data/site';
+const title = 'HVAC Service Areas on the SF Peninsula | Alternative HVAC';
+const description = 'Heating, air conditioning and heat pump service from Burlingame to Los Altos and Half Moon Bay. See the Peninsula cities Alternative HVAC Solutions serves.';
+const [hq, hmb] = site.offices;
+---
+<Base title={title} description={description} crumbs={[{ name: 'Service Areas', href: '/service-areas/' }]}>
+  <section class="ahsm-sec ahsm-bleed" style="background:#fff;padding-bottom:0">
+    <div class="ahsm-wrap">
+      <div class="ahsm-intro" style="margin:0">
+        <h1 style="font-size:clamp(30px,3.4vw,46px);margin-bottom:16px">HVAC service areas on the San Francisco Peninsula</h1>
+        <p>{site.name} installs and services heat pumps, air conditioning and heating systems along the Highway 101 corridor from Burlingame to Los Altos, and on the Coastside from our Half Moon Bay office. {site.tenureLine}.</p>
+      </div>
+    </div>
+  </section>
+
+  <ServiceAreas
+    eyebrow="Cities we serve"
+    heading="Heating and cooling service, city by city"
+    lead="Choose your city for local system recommendations, permit notes and the rebates available where you live."
+  />
+
+  <section class="ahsm-sec ahsm-mist ahsm-bleed">
+    <div class="ahsm-wrap">
+      <p class="ahsm-eyebrow">Two local offices</p>
+      <h2>Where our crews start their day</h2>
+      <div class="ahsm-grid3" style="margin-top:32px">
+        <article class="ahsm-card">
+          <h3>San Carlos headquarters</h3>
+          <p>{hq.street}<br>{hq.city}, {hq.region} {hq.zip}</p>
+          <p style="margin-top:10px!important"><a class="ahsm-link" href={site.phoneHref}>{site.phone}</a></p>
+        </article>
+        <article class="ahsm-card">
+          <h3>Half Moon Bay office</h3>
+          <p>{hmb.street}<br>{hmb.city}, {hmb.region} {hmb.zip}</p>
+          <p style="margin-top:10px!important">Serving Half Moon Bay and the Coastside.</p>
+        </article>
+        <article class="ahsm-card">
+          <h3>Not sure if we cover you?</h3>
+          <p>If you are on the Peninsula between Burlingame and Los Altos, or on the Coastside, the answer is almost certainly yes. Call and we will confirm.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <EstimateCta
+    heading="Request a free in-home HVAC estimate"
+    lead="Tell us what you need and a comfort advisor will follow up within one business day."
+    points={['No-pressure, written proposal', 'Rebate paperwork help', 'Local crews, two offices']}
+    context="service-areas"
+  />
+</Base>

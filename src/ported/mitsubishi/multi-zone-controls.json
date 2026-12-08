@@ -1,0 +1,65 @@
+{
+  "title": "Mitsubishi Multi-Zone Systems & Comfort App Controls | Peninsula",
+  "description": "Mitsubishi multi-zone heat pumps, air handlers and Comfort app controls (formerly kumo cloud) for Peninsula homes. Diamond Contractor Elite in San Carlos.",
+  "faqEyebrow": "Multi-Zone FAQ",
+  "faqHeading": "Mitsubishi multi-zone & controls FAQs",
+  "ctaHeading": "Get a Mitsubishi multi-zone estimate",
+  "ctaLead": "Tell us which rooms and floors need attention. We’ll design a Mitsubishi multi-zone system, choose the right indoor units and set up your controls.",
+  "ctaPoints": [
+    "No-pressure, written proposal",
+    "Rebate paperwork help",
+    "12-year warranty on qualifying installs*"
+  ],
+  "crumbs": [
+    {
+      "name": "Mitsubishi",
+      "href": "/mitsubishi/"
+    },
+    {
+      "name": "Multi-Zone & Controls",
+      "href": "/mitsubishi/multi-zone-controls/"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is a Mitsubishi multi-zone system?",
+      "a": "A Mitsubishi multi-zone system connects one outdoor heat pump to several indoor units so different rooms or floors can be heated and cooled to their own temperatures. Indoor units can be ductless, ducted or a mix of both."
+    },
+    {
+      "q": "How many zones can one Mitsubishi outdoor unit serve?",
+      "a": "Select Mitsubishi multi-zone outdoor units connect up to eight indoor units. The right number depends on the outdoor unit model and the combined capacity of the indoor units, which we size during your in-home assessment."
+    },
+    {
+      "q": "Can I mix ducted and ductless units on one system?",
+      "a": "Yes. A Mitsubishi multi-zone system can combine a ducted air handler or ducted concealed units with ductless wall, ceiling cassette or floor-mounted units on the same outdoor unit."
+    },
+    {
+      "q": "What is a multi-position air handler?",
+      "a": "It is a ducted indoor unit that can be installed upright, horizontally or downflow — in a closet, attic, garage or crawlspace — to deliver heating and cooling to a whole floor through ductwork."
+    },
+    {
+      "q": "What happened to the kumo cloud app?",
+      "a": "Mitsubishi Electric replaced kumo cloud® with the Comfort app by Mitsubishi Electric. The Comfort app works with existing Mitsubishi systems and new units with built-in Wi-Fi, and we can help move your system to it."
+    },
+    {
+      "q": "Can I control each zone from my phone?",
+      "a": "Yes. The Comfort app by Mitsubishi Electric lets you set temperature, mode and schedules for each indoor unit from a smartphone, including separate seasonal schedules for summer and winter."
+    },
+    {
+      "q": "Do I need a thermostat in every room?",
+      "a": "Each zone needs a control. That can be the handheld remote, a Mitsubishi wired or wireless wall controller, or the Comfort app — most homeowners use a combination."
+    },
+    {
+      "q": "Is a multi-zone system more efficient than central air?",
+      "a": "It can be. Multi-zone systems condition only the rooms in use, avoid duct losses for ductless zones, and use INVERTER compressors that ramp to the actual load instead of cycling on and off."
+    },
+    {
+      "q": "Can I add zones later?",
+      "a": "Often, yes, if the outdoor unit has available connections and capacity. Planning for future zones — such as an addition or ADU — during the original design makes later expansion simpler."
+    },
+    {
+      "q": "Do you service existing Mitsubishi multi-zone systems?",
+      "a": "Yes. We service, maintain and upgrade Mitsubishi multi-zone systems across the Peninsula, including controls upgrades and app setup."
+    }
+  ]
+}

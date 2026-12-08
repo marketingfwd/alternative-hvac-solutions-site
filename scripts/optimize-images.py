@@ -11,6 +11,13 @@ dims = {}
 for name in sorted(os.listdir(SRC)):
     stem, ext = os.path.splitext(name)
     im = Image.open(os.path.join(SRC, name))
+    if ext == '.webp' or (ext == '.png' and 'logo' not in stem):  # product cut-outs and photos already processed
+        im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB')
+        if im.width > 1000:
+            im = im.resize((1000, round(im.height * 1000 / im.width)), Image.LANCZOS)
+        im.save(f'{OUT}/{stem}.webp', quality=82, method=6)
+        dims[f'{stem}.webp'] = im.size
+        continue
     if ext == '.png':  # logos: lossless, keep transparency
         im = im.convert('RGBA')
         if im.width > LOGO_WIDTH:
@@ -25,4 +32,5 @@ for name in sorted(os.listdir(SRC)):
         suffix = '' if w == widths[0] else f'-{w}'
         out.save(f'{OUT}/{stem}{suffix}.webp', quality=74, method=6)
         dims[f'{stem}{suffix}.webp'] = out.size
-print(json.dumps(dims, indent=1))
+json.dump({k: list(v) for k, v in dims.items()}, open('src/data/image-dims.json', 'w'), indent=1)
+print(f'{len(dims)} images written; sizes in src/data/image-dims.json')

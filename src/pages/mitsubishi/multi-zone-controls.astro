@@ -1,0 +1,18 @@
+---
+// Ported from the WordPress page (Oct 2026). Copy lives in src/ported/mitsubishi/multi-zone-controls.*
+import Base from '../../layouts/Base.astro';
+import Faq from '../../components/Faq.astro';
+import EstimateCta from '../../components/EstimateCta.astro';
+import { faqSchema, serviceSchema } from '../../data/schema';
+import meta from '../../ported/mitsubishi/multi-zone-controls.json';
+import top from '../../ported/mitsubishi/multi-zone-controls.top.html?raw';
+import related from '../../ported/mitsubishi/multi-zone-controls.related.html?raw';
+const url = new URL(Astro.url.pathname, 'https://alternativehvacs.com').href;
+const schema = [faqSchema(meta.faq), serviceSchema(meta.ctaHeading, meta.description, url)];
+---
+<Base title={meta.title} description={meta.description} crumbs={meta.crumbs} schema={schema}>
+  <Fragment set:html={top} />
+  <Faq items={meta.faq} eyebrow={meta.faqEyebrow} heading={meta.faqHeading} />
+  <EstimateCta heading={meta.ctaHeading} lead={meta.ctaLead} points={meta.ctaPoints} context="multi-zone-controls" />
+  <Fragment set:html={related} />
+</Base>
